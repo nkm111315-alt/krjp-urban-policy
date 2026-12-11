@@ -37,9 +37,17 @@ a{color:var(--kr)}
 .top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px)}
 .top::after{content:"";display:block;height:5px;background:linear-gradient(90deg,var(--kr) 0 50%,var(--jp) 50% 100%)}
 .nav{display:flex;gap:2px;overflow-x:auto;max-width:1240px;margin:0 auto;padding:8px max(5vw,16px);align-items:center}
-.nav a{flex:none;padding:8px 11px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
+.nav a{flex:none;padding:8px 9px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
 .nav a:hover,.nav a:focus-visible{background:var(--panel)}
 .brand{display:flex;align-items:center;gap:8px;font-weight:700;margin-right:6px;font-family:"IBM Plex Sans KR",sans-serif}
+button.theme-tog,button.theme-tog[aria-pressed]{flex:none;margin-left:auto;position:sticky;right:0;display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:14px;font-weight:600;cursor:pointer;box-shadow:-14px 0 10px -2px var(--bg)}
+button.theme-tog:hover,button.theme-tog:focus-visible{background:var(--panel)}
+.theme-tog svg{width:17px;height:17px;fill:#e0b62c;stroke:#e0b62c}
+.theme-tog .i-moon{fill:#5b8fd9;stroke:none}
+.theme-tog .i-sun{display:none}
+.theme-tog[aria-pressed=true] .i-moon{display:none}
+.theme-tog[aria-pressed=true] .i-sun{display:block}
+@media(max-width:600px){.theme-tog span{display:none}button.theme-tog,button.theme-tog[aria-pressed]{padding:7px 10px}}
 .logo{width:46px;height:33px;flex:none}
 .lede{font-size:18px;color:var(--mute);margin-top:12px}
 .sign{display:flex;align-items:center;gap:14px;margin-bottom:12px}
@@ -226,11 +234,23 @@ section.band:not(.open) .sign{margin-bottom:0}
 @media(max-width:620px){.skyband{height:76px}.stn{width:40px;height:40px;font-size:15px;border-radius:12px}}
 @media(prefers-reduced-motion:no-preference){.flow{animation:fl 1.6s linear infinite}@keyframes fl{to{stroke-dashoffset:-20}}.tw{animation:tw 3s ease-in-out infinite}@keyframes tw{50%{opacity:.15}}.bob{animation:bob 2.4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-4px)}}.wave{animation:wv 6s linear infinite}@keyframes wv{to{transform:translateX(-40px)}}.sway{transform-box:fill-box;transform-origin:50% 100%;animation:sw 5s ease-in-out infinite}@keyframes sw{50%{transform:rotate(1.4deg)}}}
 </style>
+<script>
+// 다크 모드: 고른 값을 기억하고, 고른 적이 없으면 기기 설정을 따름
+(()=>{const K='krjp-theme',root=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)');
+  let saved=null;try{saved=localStorage.getItem(K);}catch(e){}
+  if(saved==='dark'||saved==='light')root.dataset.theme=saved;
+  const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':mq.matches;
+  const sync=()=>{const b=document.getElementById('themetog');if(b){const d=isDark();b.setAttribute('aria-pressed',String(d));b.title=d?'라이트 모드로 전환':'다크 모드로 전환';}};
+  mq.addEventListener('change',sync);
+  document.addEventListener('DOMContentLoaded',()=>{const b=document.getElementById('themetog');if(!b)return;sync();
+    b.addEventListener('click',()=>{const t=isDark()?'light':'dark';root.dataset.theme=t;try{localStorage.setItem(K,t);}catch(e){}sync();});});})();
+</script>
 </head>
 <body>
 <header class="top"><nav class="nav" aria-label="섹션">
 <a class="brand" href="#overview"><svg class="logo" viewBox="0 0 62 44" aria-hidden="true"><g transform="translate(1 1) scale(.6)"><rect width="60" height="40" fill="#fff" stroke="#c4cad6" stroke-width="1.4"/><g transform="translate(30 20) rotate(33.69)"><circle r="10" fill="#0047a0"/><path d="M-10 0A10 10 0 0 1 10 0A5 5 0 0 0 0 0A5 5 0 0 1-10 0Z" fill="#cd2e3a"/><g fill="#000"><rect x="-16.3" y="-5" width="1.7" height="10"/><rect x="-18.8" y="-5" width="1.7" height="10"/><rect x="-21.3" y="-5" width="1.7" height="10"/><path d="M14.6-5h1.7v4.3h-1.7zM14.6 .7h1.7V5h-1.7zM17.1-5h1.7v4.3h-1.7zM17.1 .7h1.7V5h-1.7zM19.6-5h1.7v4.3h-1.7zM19.6 .7h1.7V5h-1.7z"/></g></g><g transform="translate(30 20) rotate(-33.69)" fill="#000"><path d="M14.6-5h1.7v4.3h-1.7zM14.6 .7h1.7V5h-1.7zM17.1-5h1.7v10h-1.7zM19.6-5h1.7v4.3h-1.7zM19.6 .7h1.7V5h-1.7z"/><path d="M-16.3-5h1.7v10h-1.7zM-18.8-5h1.7v4.3h-1.7zM-18.8 .7h1.7V5h-1.7zM-21.3-5h1.7v10h-1.7z"/></g></g><rect x="24.2" y="18.2" width="36" height="24" fill="#000" opacity=".14"/><g transform="translate(23 17) scale(.6)"><rect width="60" height="40" fill="#fff" stroke="#c4cad6" stroke-width="1.4"/><circle cx="30" cy="20" r="12" fill="#bc002d"/></g></svg>한일 도시정책 연구소</a>
 <a href="#seoul-tokyo">서울 × 도쿄</a><a href="#busan-osaka">부산 × 오사카</a><a href="#brief">정보팀 브리핑</a><a href="#bills">법안·조례</a><a href="#factors">국가 변수</a><a href="#politics">도시와 정치</a><a href="#past">과거 비교</a><a href="#future">미래 예측</a><a href="#ask">연구 질문</a><a href="#archive">자료실</a>
+<button type="button" class="theme-tog" id="themetog" aria-label="다크 모드" aria-pressed="false" title="다크 모드 전환"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><g stroke-width="2" stroke-linecap="round"><path d="M12 1.8v2.6M12 19.6v2.6M1.8 12h2.6M19.6 12h2.6M4.8 4.8l1.8 1.8M17.4 17.4l1.8 1.8M4.8 19.2l1.8-1.8M17.4 6.6l1.8-1.8"/></g></svg><span>다크 모드</span></button>
 </nav></header>
 
 <section class="hero" id="overview"><svg id="scene1" aria-hidden="true"></svg>
