@@ -141,5 +141,16 @@
     "impact": "상징적 공급 신호, 정부-서울시 갈등 변수",
     "updated": "2026-12-03",
     "source": "https://www.fnnews.com/news/202612030949398249"
+  },
+  {
+    "id": "jp-toshisaisei",
+    "country": "JP",
+    "scope": "국가",
+    "title": "도시재생특별조치법 등 개정법",
+    "summary": "민간 투자를 끌어들이는 도시재생정비협정과 입지적정화계획 개선을 담은 개정법입니다. 2026년 5월 27일 성립했고 일부 규정은 11월 24일 시행됐습니다.",
+    "stage": 4,
+    "impact": "도쿄·오사카 도심 재개발과 에리어 매니지먼트 촉진",
+    "updated": "2026-11-24",
+    "source": "https://www.mlit.go.jp/toshi/city_plan/toshi_city_plan_tk_000149.html"
   }
 ]
