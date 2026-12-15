@@ -15,10 +15,10 @@
 /* VOICE work: 도시정책 연구소의 비교 리포트, 지하철 안내 체계처럼 또렷하게
    IDEA 네 도시를 잇는 노선도와 역 이름판. 한국선(청)은 서울-부산, 일본선(주홍)은 도쿄-오사카, 점선은 비교 짝
    PICTURE 첫 화면의 모던 플랫 일러스트(왼쪽 청색 서울: 북한산·남산·N서울타워·판상형 아파트, 오른쪽 주홍 도쿄: 후지산·도쿄타워, 가운데 해와 동심원, 강 위 다리를 달리는 두 열차, 종이 질감)과 노선도 지도
-   COLOUR 흰 바탕, 먹색, 한국 #0a4cc2, 일본 #e2361b, 예측·강조 앰버 #f0a500
+   COLOUR 흰 바탕, 먹색, 한국 스카이블루 #4fb6ec, 일본 파스텔 옐로 #f6d65a, 예측·강조 코랄 #e0704f (글자에는 진한 톤 --krt·--jpt)
    TYPE IBM Plex Sans KR 700 + Noto Sans KR
    LAYOUT 제목 위, 전폭 노선도 아래. 도시 짝마다 두 개의 역 이름판 칼럼과 비교 판정 띠. 폰에서는 한 칼럼 */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#121418,#e9ecf1);--mute:light-dark(#5b6270,#9aa3b2);--line:light-dark(#e2e5ea,#262b34);--panel:light-dark(#f4f5f7,#161a21);--land:light-dark(#eef0f3,#1a1f28);--kr:light-dark(#0a4cc2,#5b8dff);--jp:light-dark(#e2361b,#ff6a4d);--fc:#f0a500;--krs:light-dark(#e9f0fd,#14213d);--jps:light-dark(#fdeeeb,#3a1914);--edge:light-dark(#121418,#4a5366);--sky1:light-dark(#cfe5ff,#0f1b33);--sky2:light-dark(#f4f9ff,#16223d);--sea:light-dark(#d9ecff,#122644);--landk:light-dark(#eef4ff,#1c2740);--landj:light-dark(#fff1ec,#2e1f24);--win:#ffd35a}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#121418,#e9ecf1);--mute:light-dark(#5b6270,#9aa3b2);--line:light-dark(#e2e5ea,#262b34);--panel:light-dark(#f4f5f7,#161a21);--land:light-dark(#eef0f3,#1a1f28);--kr:light-dark(#4fb6ec,#6cc8f5);--jp:light-dark(#f6d65a,#f2d36b);--krt:light-dark(#0b6ea3,#8fd6fa);--jpt:light-dark(#8a6400,#f7dd78);--fc:light-dark(#e0704f,#ff9a7a);--krs:light-dark(#e6f5fd,#10283a);--jps:light-dark(#fdf7dc,#332c12);--edge:light-dark(#121418,#4a5366);--sky1:light-dark(#cfe5ff,#0f1b33);--sky2:light-dark(#f4f9ff,#16223d);--sea:light-dark(#d9ecff,#122644);--landk:light-dark(#eaf6fd,#14283a);--landj:light-dark(#fff9e3,#2c2715);--win:#ffd35a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
@@ -28,7 +28,7 @@ h1{font-size:clamp(28px,4.2vw,48px)}
 h2{font-size:clamp(23px,2.8vw,31px)}
 h3{font-size:19px}
 p{margin:0 0 12px;max-width:70ch}
-a{color:var(--kr)}
+a{color:var(--krt)}
 .band{padding-block:clamp(30px,4.5vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 .alt{background-color:var(--panel);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='200'%3E%3Cg fill='%237d8bab' fill-opacity='.10'%3E%3Crect x='6' y='118' width='30' height='70'/%3E%3Crect x='40' y='84' width='22' height='104'/%3E%3Crect x='50' y='72' width='2' height='12'/%3E%3Cpath d='M66 188v-34l16-12 16 12v34z'/%3E%3Ccircle cx='112' cy='170' r='11'/%3E%3Ccircle cx='122' cy='162' r='13'/%3E%3Crect x='116' y='176' width='3' height='12'/%3E%3Crect x='140' y='126' width='38' height='62'/%3E%3Cpath d='M196 188l6-92h3l6 92z'/%3E%3Crect x='194' y='130' width='19' height='5' rx='2'/%3E%3Crect x='224' y='100' width='24' height='88'/%3E%3Crect x='252' y='140' width='34' height='48'/%3E%3Cpath d='M248 140l21-14 21 14z'/%3E%3Crect x='298' y='112' width='20' height='76'/%3E%3Crect x='322' y='150' width='32' height='38'/%3E%3Ccircle cx='340' cy='142' r='9'/%3E%3Crect x='0' y='188' width='360' height='3'/%3E%3C/g%3E%3Cg fill='%23ffffff' fill-opacity='.55'%3E%3Crect x='11' y='126' width='5' height='5'/%3E%3Crect x='24' y='126' width='5' height='5'/%3E%3Crect x='11' y='140' width='5' height='5'/%3E%3Crect x='24' y='154' width='5' height='5'/%3E%3Crect x='45' y='94' width='4' height='4'/%3E%3Crect x='54' y='94' width='4' height='4'/%3E%3Crect x='45' y='110' width='4' height='4'/%3E%3Crect x='54' y='126' width='4' height='4'/%3E%3Crect x='146' y='134' width='26' height='2'/%3E%3Crect x='146' y='144' width='26' height='2'/%3E%3Crect x='146' y='154' width='26' height='2'/%3E%3Crect x='146' y='164' width='26' height='2'/%3E%3Crect x='229' y='108' width='5' height='5'/%3E%3Crect x='238' y='120' width='5' height='5'/%3E%3Crect x='229' y='136' width='5' height='5'/%3E%3Crect x='302' y='120' width='4' height='4'/%3E%3Crect x='310' y='134' width='4' height='4'/%3E%3Crect x='78' y='170' width='8' height='18'/%3E%3C/g%3E%3Cg fill='%237d8bab' fill-opacity='.07'%3E%3Crect x='20' y='20' width='60' height='10' rx='5'/%3E%3Crect x='34' y='12' width='30' height='10' rx='5'/%3E%3Crect x='250' y='36' width='50' height='8' rx='4'/%3E%3C/g%3E%3C/svg%3E");background-size:360px 200px;background-position:0 100%}
@@ -101,12 +101,12 @@ svg .pill{font:700 13px "Noto Sans KR",sans-serif;fill:var(--ink);stroke:none}
 .bbody{padding:4px 18px 16px}
 .bbody h4{margin:14px 0 6px;font-size:14px;color:var(--mute);font-weight:500}
 .stat{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:8px 0;border-top:1px solid var(--line)}
-.stat b{font:700 19px "IBM Plex Sans KR",sans-serif;white-space:nowrap;text-align:right;color:var(--c)}
+.stat b{font:700 19px "IBM Plex Sans KR",sans-serif;white-space:nowrap;text-align:right;color:color-mix(in srgb,var(--c) 42%,var(--ink))}
 .stat small{grid-column:1/-1;font-size:13px;color:var(--mute)}
 .lst{list-style:none;margin:0;padding:0}
 .lst li{padding:8px 0;border-top:1px solid var(--line);font-size:15px}
 .tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;border:1px solid currentColor;margin-right:6px;white-space:nowrap}
-.t-on{color:var(--kr)}.t-plan{color:var(--fc)}.t-done{color:var(--mute)}.t-fight{color:var(--jp)}
+.t-on{color:var(--krt)}.t-plan{color:var(--fc)}.t-done{color:var(--mute)}.t-fight{color:var(--jpt)}
 .leader{display:flex;gap:10px;align-items:center;padding:10px 12px;background:var(--panel);border-radius:8px;margin-top:12px;font-size:15px}
 .verdict{border:1px solid var(--line);border-left:6px solid var(--fc);border-radius:10px;padding:14px 18px;margin-top:20px;background:var(--bg)}
 .verdict p{margin:4px 0 0;max-width:none}
@@ -119,7 +119,7 @@ input,select,textarea{font:inherit;font-size:16px;min-height:44px;padding:8px 12
 table{border-collapse:collapse;width:100%;font-size:15px}
 th{text-align:left;font-size:13px;color:var(--mute);font-weight:500;padding:8px 10px;border-bottom:2px solid var(--ink)}
 td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top;background:var(--bg)}
-.flag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:4px;color:#fff;white-space:nowrap}
+.flag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:4px;color:#10233a;white-space:nowrap}
 .flag.KR{background:var(--kr)}.flag.JP{background:var(--jp)}
 .scope{display:inline-block;font-size:12px;color:var(--mute);margin-top:4px;white-space:nowrap}
 tr.rKR>td:first-child{border-left:4px solid var(--kr)}tr.rJP>td:first-child{border-left:4px solid var(--jp)}
@@ -131,7 +131,7 @@ tr.rKR>td:first-child{border-left:4px solid var(--kr)}tr.rJP>td:first-child{bord
 .bill-t{font-weight:700}
 .small{font-size:14px;color:var(--mute)}
 .arrow{font-weight:700;white-space:nowrap}
-.up{color:var(--jp)}.down{color:var(--kr)}.mix{color:var(--mute)}
+.up{color:var(--jpt)}.down{color:var(--krt)}.mix{color:var(--mute)}
 .lead-sum{background:var(--bg);border:1px solid var(--line);border-left:6px solid var(--fc);border-radius:10px;padding:16px 20px;margin-bottom:16px}
 .lead-sum p{margin:6px 0 0;font-size:17px;max-width:none}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -170,7 +170,7 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
 @media(max-width:620px){.map{height:380px}.tl{height:900px}.lede{font-size:17px}.four{grid-template-columns:minmax(0,1fr)}.rd{width:28px;height:28px;border-width:6px}}
 @media(max-width:600px){table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding:10px 0 10px 10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:3px 0}.stack td[data-l]::before{content:attr(data-l);display:block;font-size:12px;color:var(--mute)}.stack tr.rKR{border-left:4px solid var(--kr)}.stack tr.rJP{border-left:4px solid var(--jp)}tr.rKR>td:first-child,tr.rJP>td:first-child{border-left:0}}
 /* 애니메이션풍 도시 배경: 첫 화면과 바닥글 */
-:root{--sa:light-dark(#dde8f8,#0a1330);--sb:light-dark(#fbf4e9,#141936);--sc:light-dark(#fde2d6,#24142b);--sun:light-dark(#f0a500,#f1ead0);--halo:light-dark(rgba(240,165,0,.13),rgba(241,234,208,.07));--k1:light-dark(#c6d7f4,#25345f);--k2:light-dark(#8eaeea,#1c2b56);--k3:light-dark(#3d72d6,#152149);--k4:light-dark(#0a4cc2,#0e1838);--j1:light-dark(#fad0c3,#3b2337);--j2:light-dark(#f39f88,#331f30);--j3:light-dark(#ea6246,#29192a);--j4:light-dark(#c92e15,#1f121e);--ink2:light-dark(#1d2433,#04060d);--snow:light-dark(#ffffff,#d9dcea);--wa:light-dark(#cbdaf3,#0d1736);--wj:light-dark(#f8d4c7,#1c1121);--lit:light-dark(#fff3d6,#ffcf4d);--cloud:light-dark(#ffffff,#283160);--star:light-dark(rgba(255,255,255,0),#ffffff);--pole:light-dark(#1d2433,#c9cfe6)}
+:root{--sa:light-dark(#dde8f8,#0a1330);--sb:light-dark(#fbf4e9,#141936);--sc:light-dark(#fff1c2,#22201a);--sun:light-dark(#f0a500,#f1ead0);--halo:light-dark(rgba(240,165,0,.13),rgba(241,234,208,.07));--k1:light-dark(#cdeafb,#24465e);--k2:light-dark(#9ad6f6,#1c3a50);--k3:light-dark(#5bbbec,#152d40);--k4:light-dark(#2f9fd8,#0f2232);--j1:light-dark(#fdf1c4,#4a4122);--j2:light-dark(#f9e08a,#3c351b);--j3:light-dark(#f2cb55,#2f2914);--j4:light-dark(#dcae2c,#221d0e);--ink2:light-dark(#1d2433,#04060d);--snow:light-dark(#ffffff,#d9dcea);--wa:light-dark(#cdeafb,#0d1f2e);--wj:light-dark(#fbecb5,#1f1b0d);--lit:light-dark(#fff3d6,#ffcf4d);--cloud:light-dark(#ffffff,#283160);--star:light-dark(rgba(255,255,255,0),#ffffff);--pole:light-dark(#1d2433,#c9cfe6)}
 .hero{position:relative;overflow:hidden;background:var(--sb)}
 .hero>svg,.fscene>svg{position:absolute;inset:0;width:100%;height:100%}
 .hero-in{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:clamp(36px,6vw,72px) max(5vw,16px) 0}
@@ -219,16 +219,16 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
 .arc-h ul{margin:6px 0 0;padding-left:18px}
 .arc .tools{margin:12px 0 0}
 .doc{background:var(--bg);border-radius:12px;padding:20px 24px;margin-top:6px;max-height:70vh;overflow:auto}
-.doc h1{font-size:24px;margin-bottom:4px}.doc h2{font-size:20px;margin:24px 0 8px}.doc h3{font-size:17px;margin:14px 0 6px;color:var(--kr)}.doc h4{font-size:14px;color:var(--mute);margin:10px 0 4px}
+.doc h1{font-size:24px;margin-bottom:4px}.doc h2{font-size:20px;margin:24px 0 8px}.doc h3{font-size:17px;margin:14px 0 6px;color:var(--krt)}.doc h4{font-size:14px;color:var(--mute);margin:10px 0 4px}
 .doc .meta{color:var(--mute);font-size:13px}.doc .note{background:var(--pfc);padding:8px 12px;border-radius:8px}.doc .lead{font-weight:700;font-size:17px}
 .doc table{border-spacing:0;margin:6px 0 12px}.doc th,.doc td{background:transparent;border:1px solid var(--line);border-radius:0;padding:6px 8px;font-size:14px}
 .doc ul{margin:4px 0 8px;padding-left:20px}.doc li{margin:2px 0}
 .doc-print{position:fixed;left:-12000px;top:0;width:760px;max-height:none;overflow:visible;padding:40px 44px;border-radius:0;background:#fff;color:#1d2433;font:15px/1.6 "Noto Sans KR",sans-serif}
-.doc-print *{color:#1d2433}.doc-print h3{color:#0a4cc2}.doc-print h4,.doc-print .meta{color:#6b7280}.doc-print .note{background:#fff3c4}
+.doc-print *{color:#1d2433}.doc-print h3{color:#0b6ea3}.doc-print h4,.doc-print .meta{color:#6b7280}.doc-print .note{background:#fff3c4}
 .doc-print th,.doc-print td{border:1px solid #c7cedb;background:#fff}.doc-print th{background:#d6e9f8}
 @media(max-width:600px){.arc-h{grid-template-columns:minmax(0,1fr);gap:4px}.doc{padding:14px}}
 /* 다크 모드 보정 */
-:root{--lk:light-dark(#0a4cc2,#9bbcff);--lj:light-dark(#c92e15,#ff9d84)}
+:root{--lk:light-dark(#0b6ea3,#8fd6fa);--lj:light-dark(#8a6400,#f7dd78)}
 .sign[style*="--ink"] .stn{color:var(--bg)}
 .verdict,.lead-sum{border:1px solid rgba(255,255,255,.08)}
 /* 조금 진한 파스텔톤 */
@@ -545,7 +545,7 @@ const drawMap=()=>{
   o+=`<circle cx="${nj[0]}" cy="${nj[1]}" r="5" fill="var(--bg)" stroke="var(--jp)" stroke-width="3"/>${n?'':`<text class="cap" x="${nj[0]+12}" y="${nj[1]+4}">나고야</text>`}`;
   o+=pill(mid([sx,sy],c1,[tx,ty]),'서울 × 도쿄')+pill(mid([bx,by],c2,[ox,oy]),'부산 × 오사카');
   const lab=(k,mode)=>{const [x,y]=P(k),s=ST[k],col=`var(--${s[2]})`;let r=`<circle cx="${x}" cy="${y}" r="${n?11:14}" fill="var(--bg)" stroke="${col}" stroke-width="${n?5:6}"/>`;
-    const lines=[[s[3],'nm',''],[s[4],'st',`fill:${col}`],[s[5],'cap','']];const wMax=Math.max(...lines.map(l=>l[0].length))*(n?12:14);
+    const lines=[[s[3],'nm',''],[s[4],'st',`fill:var(--${s[2]}t)`],[s[5],'cap','']];const wMax=Math.max(...lines.map(l=>l[0].length))*(n?12:14);
     let ax,ay,anc;
     if(mode==='right'){ax=x+(n?18:24);ay=y-8;anc='start';if(ax+wMax>W-6){ax=W-6;anc='end';}}
     else if(mode==='left'){ax=x-(n?18:24);ay=y-8;anc='end';}
@@ -851,7 +851,7 @@ const draw=()=>{
     const Tp=30,Bt=20,y=t=>Tp+f(t)*(H-Tp-Bt),xk=W/2-26,xj=W/2+26;
     o+=`<rect x="8" y="${y(BRK)}" width="${W-16}" height="${y(NOW)-y(BRK)}" fill="var(--ink)" opacity=".04"/><rect x="8" y="${y(NOW)}" width="${W-16}" height="${y(T1)-y(NOW)}" fill="var(--fc)" opacity=".12" rx="6"/>`;
     for(const t of TICKS)if(t!==2030)o+=`<text x="${W/2}" y="${y(t)+5}" text-anchor="middle" class="cap">${t}</text>`;
-    o+=`<text x="${W/2}" y="${y(2029.3)}" text-anchor="middle" class="cap">예측</text><text x="${xk}" y="16" text-anchor="middle" style="fill:var(--kr);font-weight:700">한국</text><text x="${xj}" y="16" text-anchor="middle" style="fill:var(--jp);font-weight:700">일본</text>`;
+    o+=`<text x="${W/2}" y="${y(2029.3)}" text-anchor="middle" class="cap">예측</text><text x="${xk}" y="16" text-anchor="middle" style="fill:var(--krt);font-weight:700">한국</text><text x="${xj}" y="16" text-anchor="middle" style="fill:var(--jpt);font-weight:700">일본</text>`;
     const lane=(c,lx,side)=>{let r='';const col=`var(--${c.toLowerCase()})`;
       r+=`<line x1="${lx}" y1="${y(T0)}" x2="${lx}" y2="${y(NOW)}" stroke="${col}" stroke-width="8" stroke-linecap="round"/><line x1="${lx}" y1="${y(NOW)}" x2="${lx}" y2="${y(T1)}" stroke="${col}" stroke-width="8" stroke-dasharray="2 10" stroke-linecap="round"/>`;
       let last=-1e9;for(const [t,l] of EV[c]){const cy=y(t),ly=Math.max(cy,last+20);last=ly;const tx=lx+side*16;
