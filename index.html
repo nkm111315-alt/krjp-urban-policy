@@ -175,6 +175,14 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
 .hero>svg,.fscene>svg{position:absolute;inset:0;width:100%;height:100%}
 .hero-in{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:clamp(36px,6vw,72px) max(5vw,16px) 0}
 .hero .lede{opacity:.85}
+.upd{flex:none;display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap;color:var(--mute);background:color-mix(in srgb,var(--ink) 7%,transparent)}
+.upd::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.55}
+.upd.new{color:light-dark(#7a5a00,#ffd86b);background:color-mix(in srgb,#ffcf4d 30%,transparent)}
+.upd.new::before{opacity:1}
+.sign .upd{margin-left:auto}.sign .upd+.tog{margin-left:0}
+.upd-line{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 4px;font-size:14px;color:var(--ink)}
+.upd-line .upd{font-size:13px}
+@media(max-width:620px){.sign .upd{font-size:12px;padding:3px 8px}.sign{flex-wrap:wrap}}
 .hero .rates{max-width:760px}
 .hero .rate{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px)}
 .city-gap{height:clamp(300px,34vw,440px)}
@@ -304,6 +312,7 @@ addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(mark);},{passiv
 <div class="hero-in" id="heroin">
 <h1>서울과 도쿄의 고가 시장은 숨 고르기에 들어갔고,<br>부산과 오사카는 대형 사업만 바라본다</h1>
 <p class="lede">서울 아파트값은 약 95주 만에 주간 하락으로 돌아섰고, 도쿄 23구 신축 평균은 10월에 15.5% 내렸습니다. 두 쌍의 도시를 같은 기준으로 비교합니다. 부동산 시장과 도시·건축·부동산 정책만 다루고, 다른 분야 정책은 다루지 않습니다.</p>
+<p class="upd-line" id="updline" hidden></p>
 <div class="rates">
 <div class="rate" style="--c:var(--kr)"><span>한국은행 기준금리</span><b>3.25%</b><span>2026년 11월 26일 0.25%p 인상</span></div>
 <div class="rate" style="--c:var(--jp)"><span>일본은행 정책금리</span><b>1.25%</b><span>2026년 9월 인상, 31년 만의 최고</span></div>
@@ -578,8 +587,28 @@ const renderContent=C=>{CUR=C;
   document.getElementById('pastbody').innerHTML=AR(C.past).map(p=>trw(p,['항목','도쿄 1989~1991','서울 2025~2026','판단'])).join('');
   document.getElementById('past2body').innerHTML=AR(C.past2).map(p=>trw(p,['항목','오사카','부산','판단'])).join('');
   document.getElementById('fc4').innerHTML=AR(C.forecast).map(f=>`<article class="who" style="--c:var(--${CK(f[0])})"><h3>${esc(f[1])}</h3>${AR(f[2]).map(r=>`<div class="sc"><b>${NUM(r[1])}%</b><div><strong>${esc(r[0])}</strong><div class="bar"><div style="width:${NUM(r[1])}%"></div></div><div class="small">${esc(r[2])}</div></div></div>`).join('')}</article>`).join('');
-  document.getElementById('cal').innerHTML=AR(C.calendar).map(c=>{const k=CK(c[1]).toUpperCase();return `<li><time>${esc(c[0])}</time><div><span class="flag ${k}">${FLAG[k]}</span> ${esc(c[2])}</div></li>`;}).join('');};
+  document.getElementById('cal').innerHTML=AR(C.calendar).map(c=>{const k=CK(c[1]).toUpperCase();return `<li><time>${esc(c[0])}</time><div><span class="flag ${k}">${FLAG[k]}</span> ${esc(c[2])}</div></li>`;}).join('');if(window.__renderUpd)window.__renderUpd();};
 renderContent(SEED);
+
+// 섹션별 마지막 갱신일: content.json의 updated와 최신 브리핑 날짜로 표시
+const SECNAME={overview:'첫 화면','mapband':'노선도','seoul-tokyo':'서울 × 도쿄','busan-osaka':'부산 × 오사카',brief:'정보팀 브리핑',bills:'법안·조례',factors:'국가 변수',politics:'도시와 정치',past:'과거 비교',future:'미래 예측',archive:'자료실'};
+let BRIEF_LATEST='';
+const KD=d=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d||''));return m?`${+m[2]}월 ${+m[3]}일`:String(d||'');};
+const renderUpd=()=>{const U=Object.assign({},(CUR&&CUR.updated)||{});if(BRIEF_LATEST)U.brief=BRIEF_LATEST;if(CUR&&/^\d{4}-\d{2}-\d{2}$/.test(String(CUR.asof)))U.archive=String(CUR.asof);
+  const dates=Object.values(U).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d)).sort();const latest=BRIEF_LATEST||dates[dates.length-1]||'';
+  for(const id in SECNAME){const sec=document.getElementById(id);if(!sec||id==='overview')continue;const sg=sec.querySelector('.sign');if(!sg)continue;
+    let el=sg.querySelector('.upd');const d=U[id];
+    if(!d){if(el)el.remove();continue;}
+    if(!el){el=document.createElement('span');el.className='upd';const h=sg.querySelector('h2');h.after(el);}
+    const isNew=d===latest;el.classList.toggle('new',isNew);el.textContent=isNew?`새로 갱신 · ${KD(d)}`:`${KD(d)} 갱신`;el.title=`이 섹션의 마지막 갱신일: ${d}`;}
+  const line=document.getElementById('updline');if(!line||!BRIEF_LATEST)return;
+  const today=Object.keys(SECNAME).filter(id=>id!=='brief'&&id!=='archive'&&U[id]===latest).map(id=>SECNAME[id]);
+  const lastSec=Object.keys(SECNAME).filter(id=>id!=='brief'&&id!=='archive').map(id=>U[id]).filter(Boolean).sort().pop();
+  let msg;if(today.length)msg=`정보팀 ${KD(latest)} 업데이트: 브리핑과 ${today.join(', ')} 갱신`;
+  else{const ls=lastSec?Object.keys(SECNAME).filter(id=>id!=='brief'&&id!=='archive'&&U[id]===lastSec).map(id=>SECNAME[id]):[];
+    msg=`정보팀 ${KD(latest)} 업데이트: 새 브리핑을 올렸고 섹션 내용은 그대로입니다`+(lastSec?` (마지막 섹션 갱신 ${KD(lastSec)}: ${ls.join(', ')})`:'');}
+  line.innerHTML=`<span class="upd new">최근 업데이트</span><span></span>`;line.lastChild.textContent=msg;line.hidden=false;};
+window.__renderUpd=renderUpd;renderUpd();
 
 // 보관본 문서: 화면 보기, Word(docx), PDF 공용 구조
 const docBlocks=C=>{const B=[],P=(t,x)=>B.push({t,x:String(x??'')}),T=(head,rows)=>B.push({t:'table',head,rows:AR(rows).map(r=>AR(r).map(c=>String(c??'')))});
@@ -880,7 +909,7 @@ const showBrief=i=>{const b=briefs[i];if(!b)return;document.getElementById('blea
   desk('b-realestate',b.realestate);desk('b-politics',b.politics);desk('b-policy',b.policy);
   const k=Array.isArray(b.kpi_flags)?b.kpi_flags:[];document.getElementById('bkpi').textContent=k.length?'상단 수치 갱신 필요: '+k.map(x=>`${x.kpi} ${x.page_value} → ${x.new_value}`).join(', '):'';};
 bsel.addEventListener('change',()=>showBrief(+bsel.value));
-const setBriefs=arr=>{if(!arr.length)return;const cur=bsel.disabled?0:(+bsel.value||0);briefs=arr;
+const setBriefs=arr=>{if(!arr.length)return;const cur=bsel.disabled?0:(+bsel.value||0);briefs=arr;BRIEF_LATEST=AR(arr).map(b=>String(b&&b.date||'')).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d)).sort().pop()||'';renderUpd();
   bsel.innerHTML=briefs.map((b,i)=>`<option value="${i}">${esc(b.date)}</option>`).join('');bsel.disabled=false;
   const i=Math.min(cur,briefs.length-1);bsel.value=String(i);showBrief(i);};
 const setBills=arr=>{if(!arr.length)return;bills=arr;renderBills();const latest=bills.map(b=>String(b.updated||'')).sort().pop();st.textContent=`연구 데이터와 연결됨. 항목 ${bills.length}건, 가장 최근 확인 ${latest}.`;};

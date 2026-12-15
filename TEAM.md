@@ -49,6 +49,11 @@
    | 과거 비교 | titles.past, past, past2 | 서울 칸의 금리·대출 규제·가격 설명이 지금 수치와 맞는가. |
    | 미래 예측 | titles.future, forecast | 금리 결정, 가격 방향, 주요 법 통과 같은 변수가 생기면 해당 도시 확률과 설명을 조정(도시별 합 100). 변화가 없어도 매주 월요일에는 다시 판단. |
    | 일정 | calendar | 지난 일정 삭제, 새로 확인된 일정 추가, 날짜 순서 유지. |
+
+   **마지막 갱신일 기록 (반드시 지킴):** content.json의 `updated`는 섹션별 마지막 갱신일입니다. 사이트가 이 값으로 섹션 제목 옆에 "12월 14일 갱신", 오늘 바뀐 섹션에 "새로 갱신" 표시를 붙입니다. 내용을 실제로 바꾼 섹션만 오늘 날짜(YYYY-MM-DD)로 고치고, 유지한 섹션의 날짜는 그대로 둡니다. 키와 해당 내용:
+   - `overview`: hero, rates · `mapband`: map · `seoul-tokyo`: city.seoul, city.tokyo, pairs.st · `busan-osaka`: city.busan, city.osaka, pairs.bo
+   - `factors`: factors, titles.factors · `politics`: who, titles.politics · `past`: past, past2, titles.past · `future`: forecast, titles.future, calendar
+   - `bills`: `data/bills.json`을 바꾼 날 (bills.json은 content.json과 따로 고치지만 날짜는 여기 적음. 이날 content.json의 다른 섹션이 그대로여도 updated.bills만 고치는 것은 보관 없이 해도 됨)
    - 먼저 지금의 `data/content.json`을 그대로 `data/archive/<그 판의 asof>.json`으로 복사합니다. 같은 이름 파일이 이미 있으면 덮어쓰지 말고 `<asof>-2.json`, `-3`을 붙입니다.
    - `data/archive/index.json` 맨 앞에 {date:"<그 판의 asof>", label:"<그 판의 label>", changes:["오늘 무엇이 바뀌어서 보관하는지 1~5줄"], file:"<복사한 파일 이름>"}을 넣습니다. 보관본은 지우지 않습니다.
    - 그다음 `data/content.json`을 고칩니다: asof는 오늘(YYYY-MM-DD), label은 "YYYY년 M월 D일 판". 바뀐 수치는 시점과 출처를 stats 설명에 적고, 결론이 바뀌었으면 hero.h1, hero.lede, pairs의 title·verdict, titles도 고칩니다. 지나간 일정은 calendar에서 빼고 새 일정을 넣습니다. forecast의 도시별 확률 합은 100입니다.
