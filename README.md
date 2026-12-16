@@ -8,7 +8,7 @@
   - `updated`: 섹션별 마지막 갱신일 `{overview, mapband, seoul-tokyo, busan-osaka, factors, politics, past, future, bills}` → `YYYY-MM-DD`. 사이트가 섹션 제목 옆 갱신일과 첫 화면 "최근 업데이트" 줄에 씁니다.
 - `data/archive/index.json`: 자료실 목록 `[{date, label, changes:[...], file}]`, 최신이 앞.
 - `data/archive/<YYYY-MM-DD>.json`: 보관된 판. `content.json`과 같은 형식.
-- `data/bills.json`: 법안·조례 트래커 `[{id, country:"KR"|"JP", scope, title, summary, stage:0~4, impact, updated, source}]`.
+- `data/bills.json`: 법안·조례 트래커 `[{id, country:"KR"|"JP", scope, title, summary, stage:0~4, impact, updated, logged(사이트에 마지막으로 반영한 날), source}]`.
 - `data/briefs/index.json`: 브리핑 날짜 목록 `["YYYY-MM-DD", ...]`.
 - `data/briefs/<YYYY-MM-DD>.json`: 그날 브리핑 `{date, lead, realestate:[item], politics:[item], policy:[item], kpi_flags:[]}`, item = `{pair, city, country, headline, detail, date, source}`.
 - `data/status.json`: `{asof:"YYYY년 M월 D일", note}`.
