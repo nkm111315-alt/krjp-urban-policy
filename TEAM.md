@@ -76,14 +76,14 @@
    - `factors`: factors, titles.factors · `politics`: who, titles.politics · `past`: past, past2, titles.past · `future`: forecast, titles.future, calendar
    - `bills`: `data/bills.json`을 바꾼 날 (bills.json은 content.json과 따로 고치지만 날짜는 여기 적음. 이날 content.json의 다른 섹션이 그대로여도 updated.bills만 고치는 것은 보관 없이 해도 됨)
    - 먼저 지금의 `data/content.json`을 그대로 `data/archive/<그 판의 asof>.json`으로 복사합니다. 같은 이름 파일이 이미 있으면 덮어쓰지 말고 `<asof>-2.json`, `-3`을 붙입니다.
-   - `data/archive/index.json` 맨 앞에 {date:"<그 판의 asof>", label:"<그 판의 label>", changes:["오늘 무엇이 바뀌어서 보관하는지 1~5줄"], file:"<복사한 파일 이름>"}을 넣습니다. 보관본은 지우지 않습니다.
+   - `data/archive/index.json` 맨 앞에 {date:"<그 판의 asof>", label:"<그 판의 label>", changes:["오늘 무엇이 바뀌어서 보관하는지 1~5줄"], file:"<복사한 파일 이름>"}을 넣습니다. 보관본은 손으로 지우지 않습니다(7일이 지난 판은 9단계의 정리 도구가 지웁니다).
    - 그다음 `data/content.json`을 고칩니다: asof는 오늘(YYYY-MM-DD), label은 "YYYY년 M월 D일 판". 바뀐 수치는 시점과 출처를 stats 설명에 적고, 결론이 바뀌었으면 hero.h1, hero.lede, pairs의 title·verdict, titles도 고칩니다. 지나간 일정은 calendar에서 빼고 새 일정을 넣습니다. forecast의 도시별 확률 합은 100입니다.
 7. `data/status.json`을 {asof:"YYYY년 M월 D일", note:"정보팀 매일 밤 9시 조사, 다음 날 판. 오늘 법안 변경 n건, 새 소식 m건, 섹션 갱신 k곳(칸 이름 나열) 또는 섹션 갱신 없음."}으로 씁니다.
 8. 브리핑 파일 4개를 씁니다(같은 날짜 파일이 있으면 덮어씀).
    - `briefings/부동산/YYYY-MM-DD_부동산.md`, `briefings/정치분석/YYYY-MM-DD_정치분석.md`, `briefings/정책분석/YYYY-MM-DD_정책분석.md`, `briefings/팀장 종합/YYYY-MM-DD_팀장종합.md`
    - 분야 파일: 제목 "# YYYY-MM-DD 한일 도시정책 정보팀 · <분야>", 이어서 "## 서울 × 도쿄", "## 부산 × 오사카", "## 국가 공통" 세 절. 각 절에 검증된 항목을 "- [국가·도시] 제목: 설명 (발표일, 신뢰도) — 출처 URL" 형식으로 쓰고, 절 끝에 정보원 outlook을 "> 정보원 의견:"으로 붙입니다. 항목이 없으면 "새 소식 없음". 버린 항목은 맨 아래 "## 제외한 항목"에 이유와 함께 적습니다. 정책분석 파일에는 "## 법안 트래커 변경" 절을 더해 이전 단계 → 새 단계와 근거를 적습니다.
    - 팀장 종합 파일: lead 전문, 두 짝별 핵심 3줄, 법안 변경 목록, **"## 섹션 점검표" 절(열한 칸 모두, 칸마다 갱신/유지와 이유)**, 무엇을 바꾸고 어느 판을 보관했는지, 사이트 링크.
-9. 확인합니다: `python3 tools/check.py`를 실행합니다. 이 검사는 모든 JSON이 읽히는지, 새 브리핑에서 사건 날짜가 (판 날짜 D − 1일)보다 이른데 headline 앞에 "[뒤늦게 확인] "이 없는 항목이 있는지, 예측 확률 합이 100인지, updated·logged 날짜 형식이 맞는지 봅니다. "문제 있음"이 나오면 고친 뒤 통과할 때까지 다시 실행합니다.
+9. 정리하고 확인합니다. 먼저 `python3 tools/prune_archive.py`를 실행해 판 날짜 D 기준 7일이 지난 자료실 보관본을 지웁니다(섹션 갱신이 없는 날에도 매일 실행). 이어서 `python3 tools/check.py`를 실행합니다. 이 검사는 모든 JSON이 읽히는지, 새 브리핑에서 사건 날짜가 (판 날짜 D − 1일)보다 이른데 headline 앞에 "[뒤늦게 확인] "이 없는 항목이 있는지, 예측 확률 합이 100인지, updated·logged 날짜 형식이 맞는지 봅니다. "문제 있음"이 나오면 고친 뒤 통과할 때까지 다시 실행합니다.
 10. 커밋하고 푸시합니다. 메시지는 "정보팀 업데이트 YYYY-MM-DD". 먼저 `git push origin HEAD:main`을 시도하고, 거부되면 지금 브랜치를 그대로 푸시합니다(저장소의 자동 병합 워크플로가 data/·briefings/만 바뀐 브랜치를 main에 합칩니다).
 11. 마지막에 한국어로 짧게 보고합니다: 법안 변경, 섹션 점검 결과(갱신한 칸과 유지한 칸 수), 자료실 보관 여부, 브리핑 요약, 푸시한 브랜치.
 

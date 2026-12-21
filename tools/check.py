@@ -5,6 +5,7 @@
   headline이 "[뒤늦게 확인] "으로 시작하지 않는 항목
 - 미래 예측의 도시별 확률 합이 100인지
 - content.json updated, bills.json logged 날짜 형식
+- 자료실 목록과 파일이 서로 맞는지, 7일 지난 보관본이 남아 있지 않은지
 문제가 있으면 목록을 출력하고 종료 코드 1로 끝납니다.
 """
 import datetime as dt
@@ -57,6 +58,18 @@ if not problems:
     for bill in load("data/bills.json"):
         if "logged" in bill and not DATE.match(str(bill["logged"])):
             problems.append(f"bills.json {bill.get('id')}: logged 형식이 아님 ({bill['logged']})")
+
+if not problems:
+    entries = load("data/archive/index.json")
+    listed = {e["file"] for e in entries}
+    files = {p.replace("\\", "/").rsplit("/", 1)[-1] for p in glob.glob("data/archive/*.json")}
+    files.discard("index.json")
+    for name in sorted(listed ^ files):
+        problems.append(f"자료실 목록과 파일이 맞지 않음: {name}")
+    limit = (dt.date.fromisoformat(load("data/briefs/index.json")[0]) - dt.timedelta(days=7)).isoformat()
+    for e in entries[1:]:
+        if e["date"] <= limit:
+            problems.append(f"7일 지난 보관본이 남음: {e['file']} → python3 tools/prune_archive.py 실행")
 
 if problems:
     print("문제 있음:")
