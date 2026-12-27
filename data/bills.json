@@ -24,18 +24,6 @@
     "logged": "2026-12-26"
   },
   {
-    "id": "jp-fukushuto",
-    "country": "JP",
-    "scope": "오사카",
-    "title": "부수도법(副首都法)",
-    "summary": "부수도법이 2026년 7월 24일 참의원에서 123대 121로 성립했고 10월 30일 시행됐습니다. 지정은 광역지자체의 신청과 의회 의결을 거쳐 국가가 합니다. 오사카는 특별구 설치 협정서(안, 11월 26일자)를 협의 중이며 부수도로 지정된 것은 아닙니다.",
-    "stage": 4,
-    "impact": "오사카 도시 위상과 개발 기대, 지정 경쟁이 변수",
-    "updated": "2026-10-30",
-    "source": "https://www.pref.osaka.lg.jp/o070050/koho/kohoportal/202609/tp01.html",
-    "logged": "2026-12-11"
-  },
-  {
     "id": "jp-land",
     "country": "JP",
     "scope": "국가",
@@ -46,18 +34,6 @@
     "updated": "2026-12-11",
     "source": "https://www.niigata-nippo.co.jp/articles/-/959706",
     "logged": "2026-12-12"
-  },
-  {
-    "id": "jp-osaka-ir",
-    "country": "JP",
-    "scope": "오사카",
-    "title": "유메시마 IR 구역정비계획",
-    "summary": "2023년 정부 인정을 받은 통합형 리조트 계획. 2026년 7월 경미한 변경을 신고했고 12월 주민 설명회를 엽니다.",
-    "stage": 4,
-    "impact": "베이 지역 재평가, 관광 수요 확대",
-    "updated": "2026-12-01",
-    "source": "https://www.city.osaka.lg.jp/hodoshiryo/irsuishin/0000688079.html",
-    "logged": "2026-12-11"
   },
   {
     "id": "jp-tokyo-flip",
@@ -93,18 +69,6 @@
     "impact": "공공 주도 도심 공급 확대",
     "updated": "2026-08-20",
     "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148970409",
-    "logged": "2026-12-11"
-  },
-  {
-    "id": "kr-busan-hub",
-    "country": "KR",
-    "scope": "부산",
-    "title": "부산 글로벌허브도시 특별법",
-    "summary": "부산을 물류·금융·디지털 거점으로 키우는 특례 법안. 여야 공동 발의 뒤 국회에 계류 중이며 2026년 상반기 입법 촉구가 이어졌습니다.",
-    "stage": 1,
-    "impact": "통과 시 북항·가덕도 일대 개발 기대 반영",
-    "updated": "2026-04-06",
-    "source": "https://mobile.newsis.com/view/NISX20260406_0003579160",
     "logged": "2026-12-11"
   },
   {
@@ -162,34 +126,10 @@
     "title": "도시재생특별조치법 등 개정법",
     "summary": "민간 투자를 끌어들이는 도시재생정비협정과 입지적정화계획 개선을 담은 개정법입니다. 2026년 5월 27일 성립했고 일부 규정은 11월 24일 시행됐습니다.",
     "stage": 4,
-    "impact": "도쿄·오사카 도심 재개발과 에리어 매니지먼트 촉진",
+    "impact": "도쿄 도심 재개발과 에리어 매니지먼트 촉진",
     "updated": "2026-11-24",
     "source": "https://www.mlit.go.jp/toshi/city_plan/toshi_city_plan_tk_000149.html",
     "logged": "2026-12-14"
-  },
-  {
-    "id": "jp-osaka-to-plan",
-    "country": "JP",
-    "scope": "오사카",
-    "title": "오사카 도 구상 특별구 설치 협정서(안)",
-    "summary": "11/26 법정협이 오사카시를 4특별구로 재편해 2031.1.1 이행하는 협정서안을 결정했습니다. 2027년 2월 부·시의회 제출 전망이고 공명·자민 회派는 반대합니다. 의회 제출 전이라 단계는 0으로 둡니다.",
-    "stage": 0,
-    "impact": "도시 행정 구조·광역 개발 권한 재편(부동산에는 간접 영향)",
-    "updated": "2026-11-26",
-    "source": "https://www.jiji.com/jc/article?k=2026112600112&g=pol",
-    "logged": "2026-12-19"
-  },
-  {
-    "id": "kr-gadeok-cost-law",
-    "country": "KR",
-    "scope": "부산",
-    "title": "가덕도신공항 건설 특별법 개정안(공사비 물가상승 특례)",
-    "summary": "물가변동 기준일을 계약 체결일에서 불가항력 발생일로 바꿔 공사비를 조정하는 개정안. 12/9 국토위 소위가 형평성 논란으로 보류했고 12/15 소위는 불발, 12/22 소위도 야당 의사일정 보이콧으로 열리지 못했다는 보도가 있으나 공식 확인은 안 됨. 임시회 회기는 2027.1.8 종료",
-    "stage": 1,
-    "impact": "착공 지연 위험, 우선시공 2027.2 연기·본공사 2027.6께 보도",
-    "updated": "2026-12-22",
-    "source": "https://m.news.nate.com/view/20261221n20940",
-    "logged": "2026-12-23"
   },
   {
     "id": "kr-high-risk-mortgage-rw",
@@ -202,5 +142,89 @@
     "updated": "2026-12-10",
     "logged": "2026-12-26",
     "source": "https://biz.heraldcorp.com/article/10965425"
+  },
+  {
+    "id": "kr-jngj-act",
+    "country": "KR",
+    "scope": "전남광주",
+    "title": "전남광주통합특별시 설치를 위한 특별법",
+    "summary": "광주광역시와 전라남도를 합쳐 통합특별시를 두는 법. 2026년 3월 1일 국회를 통과했고 7월 1일 특별시가 출범했습니다. 시장·군수의 도시·군기본계획을 통합특별시장이 승인하고 역세권 개발의 건폐율·용적률을 완화할 수 있는 특례를 담았습니다.",
+    "stage": 4,
+    "impact": "도시계획 권한이 지역으로 옮겨져 개발 절차 단축 기대",
+    "updated": "2026-07-01",
+    "source": "https://biz.heraldcorp.com/article/10684851",
+    "logged": "2026-12-27"
+  },
+  {
+    "id": "kr-jngj-airbase",
+    "country": "KR",
+    "scope": "전남광주",
+    "title": "광주 군공항 이전 특별법 개정안",
+    "summary": "대체 군사시설이 완공되기 전에 기존 부지를 먼저 넘겨받는 특례와 이전 지역 재정지원 근거를 담았습니다. 12/7 국방위, 12/8 법사위를 통과했지만 여야 대치로 본회의에 오르지 못했고, 민주당은 1월 8일까지인 임시국회에서 처리할 방침입니다.",
+    "stage": 2,
+    "impact": "반도체 산단 부지 확보 시점을 좌우",
+    "updated": "2026-12-13",
+    "source": "https://biz.heraldcorp.com/article/10967659",
+    "logged": "2026-12-27"
+  },
+  {
+    "id": "kr-jngj-act-sandan",
+    "country": "KR",
+    "scope": "전남광주",
+    "title": "통합특별시 특별법 개정안(국가산단 전환 특례)",
+    "summary": "통합특별시장이 요청하면 국토교통부장관이 일반산단을 국가산단으로 바꿀 수 있게 하는 개정안. 12월 1일 조계원 의원 등 10인이 발의했고 율촌 산단이 대상으로 거론됩니다.",
+    "stage": 1,
+    "impact": "동부권 산업용지 확충 기대",
+    "updated": "2026-12-01",
+    "source": "https://www.sisamagazine.co.kr/article/1000000001256",
+    "logged": "2026-12-27"
+  },
+  {
+    "id": "kr-jngj-balance-ord",
+    "country": "KR",
+    "scope": "전남광주",
+    "title": "지역균형발전 기본 조례",
+    "summary": "12월 9일 시의회 본회의에서 재석 76명 중 찬성 74명으로 가결됐습니다. 5년 단위 권역별 균형발전계획을 세우고, 균형발전지표를 도로·공원 같은 기반시설 배치 기준으로 씁니다. 공포·시행일은 확인되지 않아 의결 단계로 둡니다.",
+    "stage": 3,
+    "impact": "27개 시·군·구의 기반시설 투자 순서에 영향",
+    "updated": "2026-12-09",
+    "source": "https://www.jnilbo.com/news/articleView.html?idxno=90000091511",
+    "logged": "2026-12-27"
+  },
+  {
+    "id": "kr-jngj-ltz",
+    "country": "KR",
+    "scope": "전남광주",
+    "title": "반도체 산단 주변 토지거래허가구역 94% 해제",
+    "summary": "국토부가 12월 24일 허가구역을 364.19㎢에서 20.64㎢로 줄인다고 공고했습니다. 동구·북구·나주·장성·화순은 모두 풀리고 광산·서·남구 13개 동만 2028년 12월 28일까지 남습니다. 시행일이 12월 29일이라 의결 단계로 둡니다.",
+    "stage": 3,
+    "impact": "해제 지역 토지 거래 회복, 투기 과열 시 재지정 가능성",
+    "updated": "2026-12-24",
+    "source": "https://www.namdonews.com/news/articleView.html?idxno=933150",
+    "logged": "2026-12-27"
+  },
+  {
+    "id": "kr-jngj-chip-sandan",
+    "country": "KR",
+    "scope": "전남광주",
+    "title": "호남권 반도체 첨단국가산단 조성안",
+    "summary": "12월 15일 국무회의가 산단 규모를 250만 평에서 438만 평으로 넓히는 조성안을 의결했습니다. 예비타당성조사 면제 절차를 밟고 있고 산단 지정은 2027년 7월 예정입니다.",
+    "stage": 3,
+    "impact": "광산·서구 일대 개발 기대와 주택 수요 증가",
+    "updated": "2026-12-22",
+    "source": "https://www.sidae.com/article/2026122312332785218",
+    "logged": "2026-12-27"
+  },
+  {
+    "id": "kr-jngj-gwangcheon",
+    "country": "KR",
+    "scope": "전남광주",
+    "title": "광천터미널 일원 지구단위계획 변경",
+    "summary": "12월 22일 고시로 터미널·백화점·주상복합 복합개발의 도시계획이 확정됐습니다. 복합시설 용지는 용적률 700% 이하가 적용되고 건축 인허가가 남아 있습니다.",
+    "stage": 4,
+    "impact": "서구 도심 고밀 개발과 주상복합 공급",
+    "updated": "2026-12-22",
+    "source": "https://biz.heraldcorp.com/article/10977436",
+    "logged": "2026-12-27"
   }
 ]

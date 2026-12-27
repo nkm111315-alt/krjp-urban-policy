@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>한일 도시정책 연구소</title>
-<meta name="claude:search" content="서울과 도쿄, 부산과 오사카를 짝지어 부동산 시장과 도시·건축·부동산 정책을 비교하는 연구 사이트입니다. 네 도시를 KTX와 신칸센 노선처럼 이은 지하철 노선도식 지도, 도시별 시장 지표와 개발 사업, 법안·조례 트래커, 정보원 세 명의 매일 브리핑, 과거 비교와 도시별 시나리오 예측을 담았습니다. 첫 화면은 서울과 도쿄를 그린 모던 플랫 일러스트이고, 섹션은 주제별 도형 번호 배지를 단 접이식 카드와 파스텔 표로 되어 있습니다. 자료실에서 지난 판의 섹션 내용을 날짜별로 보고 Word·PDF로 내려받을 수 있습니다.">
-<meta name="description" content="서울×도쿄, 부산×오사카의 부동산 시장과 도시·건축·부동산 정책을 매일 비교하는 연구 사이트. 시장 지표, 법안 트래커, 정보팀 브리핑, 과거 비교와 미래 예측, 자료실.">
+<meta name="claude:search" content="서울과 도쿄의 부동산 시장과 도시·건축·부동산 정책을 비교하고, 전남광주통합특별시의 조례·법안·정책 진행을 따라가는 연구 사이트입니다. 세 도시 노선도, 도시별 시장 지표와 개발 사업, 법안·조례 트래커, 정보원 세 명의 매일 브리핑, 주간 건설 현장, 과거 비교와 시나리오 예측, 자료실을 담았습니다.">
+<meta name="description" content="서울×도쿄 비교와 전남광주통합특별시 조례·법안·정책 진행을 매일 정리하는 연구 사이트. 시장 지표, 법안 트래커, 정보팀 브리핑, 과거 비교와 미래 예측, 자료실.">
 <meta property="og:title" content="한일 도시정책 연구소">
-<meta property="og:description" content="서울×도쿄, 부산×오사카의 부동산 시장과 도시·건축·부동산 정책 비교">
+<meta property="og:description" content="서울×도쿄 비교와 전남광주통합특별시의 도시·건축·부동산 정책">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE work: 도시정책 연구소의 비교 리포트, 지하철 안내 체계처럼 또렷하게
-   IDEA 네 도시를 잇는 노선도와 역 이름판. 한국선(청)은 서울-부산, 일본선(주홍)은 도쿄-오사카, 점선은 비교 짝
+   IDEA 세 도시 노선도와 역 이름판. 한국선(청)은 서울-전남광주, 일본선은 도쿄, 점선은 비교 짝
    PICTURE 첫 화면의 모던 플랫 일러스트(왼쪽 청색 서울: 북한산·남산·N서울타워·판상형 아파트, 오른쪽 주홍 도쿄: 후지산·도쿄타워, 가운데 해와 동심원, 강 위 다리를 달리는 두 열차, 종이 질감)과 노선도 지도
    COLOUR 흰 바탕, 먹색, 한국 스카이블루 #4fb6ec, 일본 파스텔 옐로 #f6d65a, 예측·강조 코랄 #e0704f (글자에는 진한 톤 --krt·--jpt)
    TYPE IBM Plex Sans KR 700 + Noto Sans KR
@@ -165,7 +165,8 @@ tr.rKR>td:first-child{border-left:4px solid var(--kr)}tr.rJP>td:first-child{bord
 .chip{font-size:14px;text-align:left;border-radius:10px}
 .status{font-size:13px;color:var(--mute);margin-top:6px}
 footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
-@media(max-width:1000px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.four{grid-template-columns:repeat(3,minmax(0,1fr))}#jgwrap,#wkcols{align-items:start}.prog .prog-s{display:flex;align-items:center;gap:12px;margin:4px 0}.prog .track{flex:0 1 190px;min-width:110px}.prog .stage{white-space:normal}
+@media(max-width:860px){.four{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){.pair,.three,.ask{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:620px){.map{height:380px}.tl{height:900px}.lede{font-size:17px}.four{grid-template-columns:minmax(0,1fr)}.rd{width:28px;height:28px;border-width:6px}}
 @media(max-width:600px){table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding:10px 0 10px 10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:3px 0}.stack td[data-l]::before{content:attr(data-l);display:block;font-size:12px;color:var(--mute)}.stack tr.rKR{border-left:4px solid var(--kr)}.stack tr.rJP{border-left:4px solid var(--jp)}tr.rKR>td:first-child,tr.rJP>td:first-child{border-left:0}}
@@ -254,9 +255,9 @@ th{border-bottom:0;background:color-mix(in srgb,var(--ink) 12%,var(--bg));color:
 th:first-child,td:first-child{border-radius:10px 0 0 10px}th:last-child,td:last-child{border-radius:0 10px 10px 0}
 td{border-bottom:0;background:var(--pnt)}
 tr.rKR>td{background:var(--pkr)}tr.rJP>td{background:var(--pjp)}
-#factbody td:nth-child(2),#factbody td:nth-child(3),#pastbody td:nth-child(3),#past2body td:nth-child(3){background:var(--pkr)}
-#factbody td:nth-child(4),#factbody td:nth-child(5),#pastbody td:nth-child(2),#past2body td:nth-child(2){background:var(--pjp)}
-#pastbody td:nth-child(4),#past2body td:nth-child(4){background:var(--pfc)}
+#factbody td:nth-child(2),#factbody td:nth-child(3),#pastbody td:nth-child(3){background:var(--pkr)}
+#factbody td:nth-child(4),#factbody td:nth-child(5),#pastbody td:nth-child(2){background:var(--pjp)}
+#pastbody td:nth-child(4){background:var(--pfc)}
 .track i{background:color-mix(in srgb,var(--ink) 18%,transparent)}
 @media(max-width:600px){table{border-spacing:0}.stack tr{background:var(--pnt);border-radius:12px;margin-bottom:8px;padding:10px 6px;border-bottom:0}.stack tr.rKR{background:var(--pkr)}.stack tr.rJP{background:var(--pjp)}.stack td{background:transparent;border-radius:8px;padding:4px 8px}}
 /* 섹션 접기·펼치기 */
@@ -291,7 +292,7 @@ section.band:not(.open) .sign{margin-bottom:0}
 <header class="top"><div class="top-in"><nav class="nav" aria-label="섹션">
 <a class="brand" href="#overview"><svg class="logo" viewBox="0 0 62 44" aria-hidden="true"><g transform="translate(1 1) scale(.6)"><rect width="60" height="40" fill="#fff" stroke="#c4cad6" stroke-width="1.4"/><g transform="translate(30 20) rotate(33.69)"><circle r="10" fill="#0047a0"/><path d="M-10 0A10 10 0 0 1 10 0A5 5 0 0 0 0 0A5 5 0 0 1-10 0Z" fill="#cd2e3a"/><g fill="#000"><rect x="-16.3" y="-5" width="1.7" height="10"/><rect x="-18.8" y="-5" width="1.7" height="10"/><rect x="-21.3" y="-5" width="1.7" height="10"/><path d="M14.6-5h1.7v4.3h-1.7zM14.6 .7h1.7V5h-1.7zM17.1-5h1.7v4.3h-1.7zM17.1 .7h1.7V5h-1.7zM19.6-5h1.7v4.3h-1.7zM19.6 .7h1.7V5h-1.7z"/></g></g><g transform="translate(30 20) rotate(-33.69)" fill="#000"><path d="M14.6-5h1.7v4.3h-1.7zM14.6 .7h1.7V5h-1.7zM17.1-5h1.7v10h-1.7zM19.6-5h1.7v4.3h-1.7zM19.6 .7h1.7V5h-1.7z"/><path d="M-16.3-5h1.7v10h-1.7zM-18.8-5h1.7v4.3h-1.7zM-18.8 .7h1.7V5h-1.7zM-21.3-5h1.7v10h-1.7z"/></g></g><rect x="24.2" y="18.2" width="36" height="24" fill="#000" opacity=".14"/><g transform="translate(23 17) scale(.6)"><rect width="60" height="40" fill="#fff" stroke="#c4cad6" stroke-width="1.4"/><circle cx="30" cy="20" r="12" fill="#bc002d"/></g></svg>한일 도시정책 연구소</a>
 <button type="button" class="menu-tog" aria-expanded="false" aria-controls="navgroups">메뉴<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
-<ul class="groups" id="navgroups"><li class="grp"><button type="button" class="grp-b" aria-expanded="false" aria-controls="gp1">도시 비교<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="grp-p" id="gp1"><a href="#mapband"><b>네 도시 노선도</b><span>두 나라 철도 축 위의 두 비교 짝</span></a><a href="#seoul-tokyo"><b>서울 × 도쿄</b><span>수도 비교: 가격·공급·정책·판정</span></a><a href="#busan-osaka"><b>부산 × 오사카</b><span>제2도시 비교: 대형 사업과 판정</span></a></div></li><li class="grp"><button type="button" class="grp-b" aria-expanded="false" aria-controls="gp2">최신 동향<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="grp-p" id="gp2"><a href="#brief"><b>정보팀 브리핑</b><span>매일 밤 9시 조사, 다음 날 판</span></a><a href="#bills"><b>법안·조례</b><span>한일 법안과 조례의 진행 단계</span></a><a href="#ask"><b>연구 질문</b><span>궁금한 점을 정보팀에 묻기</span></a></div></li><li class="grp"><button type="button" class="grp-b" aria-expanded="false" aria-controls="gp3">정치적 변수<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="grp-p" id="gp3"><a href="#factors"><b>국가 변수</b><span>금리·대출·세제처럼 네 도시에 걸리는 변수</span></a><a href="#politics"><b>도시와 정치</b><span>시장·지사와 중앙정부, 의회의 관계</span></a></div></li><li class="grp"><button type="button" class="grp-b" aria-expanded="false" aria-controls="gp4">과거·미래<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="grp-p" id="gp4"><a href="#past"><b>과거 비교</b><span>서울은 1990년 도쿄와 닮았나</span></a><a href="#future"><b>미래 예측</b><span>2027~2030 시나리오와 확률</span></a></div></li><li><a class="grp-a" href="#archive">자료실</a></li></ul></nav>
+<ul class="groups" id="navgroups"><li class="grp"><button type="button" class="grp-b" aria-expanded="false" aria-controls="gp1">도시 비교<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="grp-p" id="gp1"><a href="#mapband"><b>세 도시 노선도</b><span>서울·전남광주와 도쿄</span></a><a href="#seoul-tokyo"><b>서울 × 도쿄</b><span>수도 비교: 가격·공급·정책·판정</span></a><a href="#jeonnam-gwangju"><b>전남광주통합특별시</b><span>조례·법안·정책 진행 상황</span></a></div></li><li class="grp"><button type="button" class="grp-b" aria-expanded="false" aria-controls="gp2">최신 동향<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="grp-p" id="gp2"><a href="#brief"><b>정보팀 브리핑</b><span>매일 밤 9시 조사, 다음 날 판</span></a><a href="#bills"><b>법안·조례</b><span>한일 법안과 조례의 진행 단계</span></a><a href="#ask"><b>연구 질문</b><span>궁금한 점을 정보팀에 묻기</span></a></div></li><li class="grp"><button type="button" class="grp-b" aria-expanded="false" aria-controls="gp3">정치적 변수<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="grp-p" id="gp3"><a href="#factors"><b>국가 변수</b><span>금리·대출·세제처럼 세 도시에 걸리는 변수</span></a><a href="#politics"><b>도시와 정치</b><span>시장·지사와 중앙정부, 의회의 관계</span></a></div></li><li class="grp"><button type="button" class="grp-b" aria-expanded="false" aria-controls="gp4">과거·미래<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><div class="grp-p" id="gp4"><a href="#past"><b>과거 비교</b><span>서울은 1990년 도쿄와 닮았나</span></a><a href="#future"><b>미래 예측</b><span>2027~2030 시나리오와 확률</span></a></div></li><li><a class="grp-a" href="#archive">자료실</a></li></ul></nav>
 <button type="button" class="theme-tog" id="themetog" aria-label="다크 모드" aria-pressed="false" title="다크 모드 전환"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><g stroke-width="2" stroke-linecap="round"><path d="M12 1.8v2.6M12 19.6v2.6M1.8 12h2.6M19.6 12h2.6M4.8 4.8l1.8 1.8M17.4 17.4l1.8 1.8M4.8 19.2l1.8-1.8M17.4 6.6l1.8-1.8"/></g></svg><span>다크 모드</span></button>
 </div></header>
 <script>
@@ -316,8 +317,8 @@ addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(mark);},{passiv
 
 <section class="hero" id="overview"><svg id="scene1" aria-hidden="true"></svg>
 <div class="hero-in" id="heroin">
-<h1>서울과 도쿄의 고가 시장은 숨 고르기에 들어갔고,<br>부산과 오사카는 대형 사업만 바라본다</h1>
-<p class="lede">서울 아파트값은 약 95주 만에 주간 하락으로 돌아섰고, 도쿄 23구 신축 평균은 10월에 15.5% 내렸습니다. 두 쌍의 도시를 같은 기준으로 비교합니다. 부동산 시장과 도시·건축·부동산 정책만 다루고, 다른 분야 정책은 다루지 않습니다.</p>
+<h1>서울과 도쿄의 고가 시장은 숨 고르기에 들어갔고,<br>전남광주는 반도체 산단에 기대를 건다</h1>
+<p class="lede">서울 아파트값은 약 95주 만에 주간 하락으로 돌아섰고, 도쿄 23구 신축 평균은 10월에 15.5% 내렸습니다. 전남광주통합특별시는 반도체 국가산단이 438만 평으로 커지고 토지거래허가구역이 12월 29일부터 94% 풀리지만 아파트값은 5주째 내렸습니다. 서울과 도쿄는 같은 기준으로 비교하고, 전남광주는 조례·법안·정책의 진행을 따라갑니다. 부동산 시장과 도시·건축·부동산 정책만 다룹니다.</p>
 <p class="upd-line" id="updline" hidden></p>
 <div class="rates">
 <div class="rate" style="--c:var(--kr)"><span>한국은행 기준금리</span><b>3.25%</b><span>2026년 11월 26일 0.25%p 인상</span></div>
@@ -328,8 +329,8 @@ addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(mark);},{passiv
 </section>
 
 <section class="band" id="mapband"><div class="wrap">
-<div class="sign dual"><span class="stn">01</span><h2>네 도시 노선도: 두 나라의 철도 축 위에 놓인 두 비교 짝</h2></div>
-<div class="map" id="map" role="img" aria-label="서울-부산 한국 노선과 도쿄-오사카 일본 노선, 서울-도쿄와 부산-오사카를 잇는 비교 점선, 도시별 핵심 수치"><svg id="maps"></svg></div>
+<div class="sign dual"><span class="stn">01</span><h2>세 도시 노선도: 서울과 도쿄는 비교 짝, 전남광주는 단독 추적</h2></div>
+<div class="map" id="map" role="img" aria-label="서울-전남광주 한국 노선과 도쿄, 서울-도쿄를 잇는 비교 점선, 도시별 핵심 수치"><svg id="maps"></svg></div>
 <p class="src" id="asof" style="margin-top:10px">기준일 2026년 12월 11일. 공개 보도와 공식 발표를 바탕으로 정리했으며, 출처는 각 항목에 링크했습니다.</p>
 </div></section>
 
@@ -339,22 +340,24 @@ addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(mark);},{passiv
 <div class="verdict"><b>비교 판정</b><p>두 수도 모두 1년간 크게 오른 뒤 고가 시장이 숨 고르기에 들어갔습니다. 서울은 한강벨트 고가 단지가 약세로 돌아서며 약 95주 만에 주간 하락이 나왔지만 외곽은 아직 오르고, 도쿄는 10월 23구 신축 평균이 15.5% 내렸지만 고가 물건 발매 공백의 영향이 큽니다. 대응 수단은 여전히 다릅니다. 서울은 전역 토지거래허가와 실거주 중심 종부세 개편, 도쿄는 구 단위 전매 제한 요청과 업계 자율 규제, 단기 양도 과세 검토입니다.</p></div>
 </div><div class="skyband" aria-hidden="true"><svg data-set="st"></svg></div></section>
 
-<section class="band" id="busan-osaka"><div class="wrap">
-<div class="sign dual"><span class="stn">03</span><h2>부산 × 오사카: 둘 다 대형 사업이 반등의 열쇠지만, 지금 거래는 약하다</h2></div>
-<div class="pair" id="pair2"></div>
-<div class="verdict"><b>비교 판정</b><p>두 도시 모두 대형 프로젝트로 침체를 벗어나려 합니다. 오사카는 우메키타와 유메시마 IR로 도심 고급 신축이 강하지만 9월 중고 맨션 성약가는 5.3% 내렸고, 부산은 가덕도신공항과 북항 재개발을 기다리며 해운대·동래만 오르고 나머지 구는 보합이나 하락입니다. 글로벌허브도시 특별법과 부수도 법안 모두 중앙 입법이 정체돼 있습니다. 오사카는 해외 관광·자본이, 부산은 중앙정부 사업과 기관 이전이 반등의 열쇠입니다.</p></div>
-</div><div class="skyband" aria-hidden="true"><svg data-set="bo"></svg></div></section>
+<section class="band" id="jeonnam-gwangju"><div class="wrap">
+<div class="sign" style="--c:var(--kr)"><span class="stn">03</span><h2>전남광주통합특별시: 반도체 산단 기대는 크지만 집값은 5주째 내린다</h2></div>
+<div class="pair" id="jgwrap"><div id="jgboard"></div>
+<article class="board" style="--c:var(--kr)"><div class="bhead"><h3>조례·법안·정책 진행</h3><span>논의부터 시행까지 다섯 단계</span></div><div class="bbody"><ul class="lst prog" id="jgbills"></ul></div></article></div>
+<div class="verdict"><b>핵심 정리</b><p>2026년 7월 광주와 전남이 합쳐 출범한 첫 통합특별시로, 비교 도시 없이 조례·법안·정책의 진행을 따라갑니다. 호남권 반도체 국가산단이 438만 평으로 커졌고 토지거래허가구역은 12월 29일부터 94% 풀리지만, 아파트값은 5주 연속 내렸고 미분양의 64%가 준공 후 물량입니다. 산단 부지인 광주 군공항을 옮기려면 특별법 개정안의 본회의 처리와 무안 주민투표가 남아 있어, 이 두 절차가 사업 속도를 가릅니다.</p></div>
+</div><div class="skyband" aria-hidden="true"><svg data-set="jg"></svg></div></section>
 
 <section class="band alt" id="brief"><div class="wrap">
 <div class="sign" style="--c:var(--fc)"><span class="stn">04</span><h2>정보팀 브리핑: 정보원 세 명의 보고를 팀장이 매일 밤 종합합니다</h2></div>
 <div class="tools"><label for="bdate" class="small">브리핑 날짜</label><select id="bdate" disabled><option>아직 없음</option></select></div>
 <div class="lead-sum"><b>팀장 종합</b><p id="blead">첫 브리핑은 매일 밤 9시쯤 정보팀이 조사를 마치면 여기에 올라옵니다.</p></div>
 <div class="three">
-<div class="desk"><h3>부동산 정보원</h3><p class="small">네 도시의 가격, 거래, 공급, 대출 규제</p><ul class="news" id="b-realestate"><li class="small">보고 대기 중</li></ul></div>
+<div class="desk"><h3>부동산 정보원</h3><p class="small">세 도시의 가격, 거래, 공급, 대출 규제</p><ul class="news" id="b-realestate"><li class="small">보고 대기 중</li></ul></div>
 <div class="desk"><h3>정치분석 정보원</h3><p class="small">도시·부동산 정책에 영향을 주는 정치만</p><ul class="news" id="b-politics"><li class="small">보고 대기 중</li></ul></div>
 <div class="desk"><h3>정책분석 정보원</h3><p class="small">도시·건축·부동산 법안과 조례의 진행</p><ul class="news" id="b-policy"><li class="small">보고 대기 중</li></ul></div>
 </div>
 <p class="status" id="bkpi"></p>
+<div id="weekly" hidden><h3 style="margin:26px 0 6px">주간 건설 현장</h3><p id="wksum"></p><div class="pair" id="wkcols"></div><p class="src" id="wknote" style="margin-top:10px"></p></div>
 </div></section>
 
 <section class="band" id="bills"><div class="wrap">
@@ -367,7 +370,7 @@ addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(mark);},{passiv
 </div><div class="skyband" aria-hidden="true"><svg data-set="build"></svg></div></section>
 
 <section class="band alt" id="factors"><div class="wrap">
-<div class="sign" style="--c:var(--ink)"><span class="stn">06</span><h2>국가 공통 변수: 네 도시 모두에 걸리는 금리·대출·세제</h2></div>
+<div class="sign" style="--c:var(--ink)"><span class="stn">06</span><h2>국가 공통 변수: 세 도시에 걸리는 금리·대출·세제</h2></div>
 <div class="scroll"><table class="stack"><thead><tr><th>변수</th><th>한국</th><th>압력</th><th>일본</th><th>압력</th></tr></thead><tbody id="factbody"></tbody></table></div>
 </div></section>
 
@@ -379,18 +382,16 @@ addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(mark);},{passiv
 </div><div class="skyband" aria-hidden="true"><svg data-set="pol"></svg></div></section>
 
 <section class="band alt" id="past"><div class="wrap">
-<div class="sign" style="--c:var(--ink)"><span class="stn">08</span><h2>과거 비교: 서울은 1990년 도쿄와 닮았고, 부산은 오사카의 길을 따라갈 수 있을까</h2></div>
+<div class="sign" style="--c:var(--ink)"><span class="stn">08</span><h2>과거 비교: 서울은 1990년 도쿄와 닮았나</h2></div>
 <h3 style="margin:8px 0 6px">서울 2025~2026 대 도쿄 1989~1991</h3>
 <div class="scroll"><table class="stack"><thead><tr><th>항목</th><th>도쿄 1989~1991</th><th>서울 2025~2026</th><th>판단</th></tr></thead><tbody id="pastbody"></tbody></table></div>
-<h3 style="margin:26px 0 6px">부산 대 오사카: 제2도시의 재생</h3>
-<div class="scroll"><table class="stack"><thead><tr><th>항목</th><th>오사카</th><th>부산</th><th>판단</th></tr></thead><tbody id="past2body"></tbody></table></div>
 <h3 style="margin:26px 0 0">정책 노선도 1985~2030</h3>
 <div class="tl" id="tl" role="img" aria-label="1985년부터 2030년까지 한국과 일본의 도시·부동산 정책 연표"><svg id="tls"></svg></div>
 <div class="legend"><span><i class="dot" style="background:var(--kr)"></i>한국선</span><span><i class="dot" style="background:var(--jp)"></i>일본선</span><span><i class="dot" style="background:var(--fc)"></i>2027~2030 예측 구간</span><span>2024년 이후는 축척을 늘려 표시</span></div>
 </div><div class="skyband" aria-hidden="true"><svg data-set="past"></svg></div></section>
 
 <section class="band" id="future"><div class="wrap">
-<div class="sign" style="--c:var(--fc)"><span class="stn">09</span><h2>미래 예측 2027~2030: 수도는 고원, 제2도시는 사업 속도가 변수</h2></div>
+<div class="sign" style="--c:var(--fc)"><span class="stn">09</span><h2>미래 예측 2027~2030: 수도는 고원, 전남광주는 산단 속도가 변수</h2></div>
 <p class="small">확률은 이 페이지 자료를 근거로 한 연구 추정이며 투자 조언이 아닙니다.</p>
 <div class="four" id="fc4"></div>
 <h3 style="margin-top:28px">주목할 일정</h3>
@@ -404,7 +405,7 @@ addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(mark);},{passiv
 <p>궁금한 비교나 가정을 적어 보세요. 답변은 이 페이지에 정리된 도시·부동산 자료만 근거로 하며 실시간 검색은 하지 않습니다.</p>
 <div class="chips" id="presets"></div>
 <label for="qa" class="small">질문</label>
-<textarea id="qa">부산이 오사카처럼 반등하려면 어떤 조건이 필요한가요?</textarea>
+<textarea id="qa">전남광주 반도체 산단이 주택시장을 바꾸려면 어떤 절차가 남았나요?</textarea>
 <div class="tools"><button id="go">분석하기</button><button id="stop" hidden>중지</button></div>
 </div>
 <div><div class="answer" id="ans" aria-live="polite">질문을 고르거나 직접 적은 뒤 '분석하기'를 누르세요.</div><p class="status" id="astat"></p></div>
@@ -420,8 +421,8 @@ addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(mark);},{passiv
 </div></section>
 
 <footer class="band" style="padding-bottom:0"><div class="wrap">
-<p>한일 도시정책 연구소. 한국은행, 한국부동산원, 국토교통부, 통계청(국가데이터처), 행정안전부, 서울시, 부산시, 일본 국토교통성, 일본 총무성, 총무성 통계국, 부동산경제연구소, 도쿄도, 오사카부·시의 공표 자료와 주요 언론 보도를 바탕으로 정리했습니다. 보도 시점에 따라 단계가 다를 수 있으니 중요한 결정 전에는 원문을 확인하세요.</p>
-<p><a href="https://likms.assembly.go.kr/bill/main.do">국회 의안정보시스템</a> · <a href="https://www.shugiin.go.jp/">일본 중의원</a> · <a href="https://www.reb.or.kr/">한국부동산원</a> · <a href="https://www.molit.go.kr/">국토교통부</a> · <a href="https://kosis.kr/">통계청 KOSIS</a> · <a href="https://www.mois.go.kr/">행정안전부</a> · <a href="https://www.mlit.go.jp/">일본 국토교통성</a> · <a href="https://www.soumu.go.jp/">일본 총무성</a> · <a href="https://www.stat.go.jp/">총무성 통계국</a> · <a href="https://www.busan.go.kr/">부산시</a> · <a href="https://www.city.osaka.lg.jp/">오사카시</a></p>
+<p>한일 도시정책 연구소. 한국은행, 한국부동산원, 국토교통부, 통계청(국가데이터처), 행정안전부, 서울시, 전남광주통합특별시, 일본 국토교통성, 일본 총무성, 총무성 통계국, 부동산경제연구소, 도쿄도의 공표 자료, 산군(sankun.com) 건설 데이터, 주요 언론 보도를 바탕으로 정리했습니다. 보도 시점에 따라 단계가 다를 수 있으니 중요한 결정 전에는 원문을 확인하세요.</p>
+<p><a href="https://likms.assembly.go.kr/bill/main.do">국회 의안정보시스템</a> · <a href="https://www.shugiin.go.jp/">일본 중의원</a> · <a href="https://www.reb.or.kr/">한국부동산원</a> · <a href="https://www.molit.go.kr/">국토교통부</a> · <a href="https://kosis.kr/">통계청 KOSIS</a> · <a href="https://www.mois.go.kr/">행정안전부</a> · <a href="https://www.mlit.go.jp/">일본 국토교통성</a> · <a href="https://www.soumu.go.jp/">일본 총무성</a> · <a href="https://www.stat.go.jp/">총무성 통계국</a> · <a href="https://www.seoul.go.kr/">서울시</a> · <a href="https://www.metro.tokyo.lg.jp/">도쿄도</a></p>
 </div><div class="fscene" aria-hidden="true"><svg id="scene2"></svg></div></footer>
 
 <script>
@@ -430,7 +431,7 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const safeUrl=u=>/^https:\/\//.test(String(u||''))?String(u):'';
 const STAGES=['논의','발의·심사','위원회·한쪽 원 통과','의결','시행'];
 const FLAG={KR:'한국',JP:'일본'};
-const SCOPES=['서울','도쿄','부산','오사카','국가'];
+const SCOPES=['서울','도쿄','전남광주','국가'];
 
 const CITY={
 seoul:{c:'kr',name:'서울',sub:'Seoul · 수도',stats:[['아파트 매매가격(주간)','−0.01%','2026년 11월 말, 약 95주 만에 하락 전환, 한국부동산원. 송파·강남·서초 약세, 노원·도봉·강북은 상승. KB 통계는 아직 소폭 상승'],['KB 시가총액 상위 50개 단지','−1.06%','2026년 11월, 약 4년 만의 최대 낙폭'],['아파트 실거래가','+15.5%','2026년 8월, 1년 전 대비, 서울시 실거래가격지수'],['정비구역 지정','190곳 · 27.2만 호','2026년 3월 기준, 서울시']],
@@ -441,30 +442,22 @@ tokyo:{c:'jp',name:'도쿄',sub:'東京 · 수도',stats:[['23구 신축 맨션 
  proj:[['on','도심 재개발: 용적률 완화를 받는 대형 분양 단지 공급 지속'],['fight','건축비 상승으로 신축 공급 감소, 가격 상승 압력']],
  pol:[['on','지요다구: 용적률 완화 단지에 인도 후 5년 전매 금지 요청'],['on','부동산협회 회원사 투기성 단기전매 억제 자율 대책(2025년 11월)'],['plan','자민당 주택토지조사회: 단기 양도차익 과세 검토']],
  lead:'고이케 유리코 도지사(2024년 3선)'},
-busan:{c:'kr',name:'부산',sub:'Busan · 제2도시',stats:[['주택 매매가격','0.00% 보합','2026년 4월 월간, 한국부동산원. 전세는 +0.27%'],['매매 거래량','3,558건','2026년 5월, 5년 평균보다 19.2% 적음'],['구별 온도차','해운대 +0.07%','2026년 6월 첫째 주. 동래 +0.05%, 원도심·서부산 13개 구는 하락·보합']],
- proj:[['on','가덕도신공항: 2029년 12월 개항 목표, 항공물류 거점 실행계획 용역 착수(2026년 5월)'],['on','북항 재개발 2단계: 항만시설 이전 2027년 목표'],['plan','북항 개폐형 돔구장 공약, 사직구장 재건축과 조율 중']],
- pol:[['plan','부산 글로벌허브도시 특별법: 국회 계류, 2026년 상반기 입법 촉구'],['on','사상구 미분양관리지역 지정(2026년 6~8월, 주택도시보증공사)'],['plan','해양수도 공약: 해사전문법원, HMM 본사 이전, 동남투자공사']],
- lead:'전재수 시장(더불어민주당, 2026년 7월 취임). 중앙정부와 같은 당'},
-osaka:{c:'jp',name:'오사카',sub:'大阪 · 제2도시',stats:[['긴키권 신축 맨션 평균','5,453만 엔','2026년 상반기, 1년 전 대비 +5.7%, 부동산경제연구소 인용 보도'],['오사카시 신축 평균','−2.9%','같은 기간, 공급 증가 영향'],['오사카부 중고 맨션 성약가(9월)','3,485만 엔','1년 전 대비 −5.3%, 중심 6구는 호가와 성약가 차이가 큼'],['우메다·나카노시마','평당 400만 엔 이상','고급 신축이 시 평균과 따로 움직임']],
- proj:[['on','우메키타 2기(그랑그린 오사카): 2026년 11월 공원 확대, 2027년도 전체 개장'],['on','유메시마 IR(MGM 오사카): 2023년 정부 인정, 2026년 7월 경미한 계획 변경 신고'],['plan','유메시마 2기 마스터플랜 Ver.3.0안(2026년 5월)']],
- pol:[['plan','부수도(副首都) 법안: 여당 협의 진행'],['plan','오사카 도(都) 구상 재추진: 2026년 지사·시장 재선거로 신임']],
- lead:'요시무라 지사·요코야마 시장(일본유신회). 유신은 중앙 연립 여당'}};
+jngj:Object.assign({c:'kr',name:'전남광주통합특별시',sub:'Jeonnam-Gwangju · 2026년 7월 출범'},{"stats":[["아파트 매매가격(주간)","−0.04%","2026년 12월 21일 기준, 5주 연속 하락(11/23 −0.01%, 11/30 −0.04%, 12/7 −0.02%, 12/14 −0.03%), 한국부동산원. 부동산원은 2026년 7월부터 광주와 전남을 합쳐 발표"],["출범 뒤 누적 매매가격","+0.44%","2026년 7월 통합특별시 출범부터 12월 14일 기준까지, 전세는 +0.02%, 한국부동산원 인용 보도"],["주택 매매 거래량(10월)","3,132건","전월 대비 +15.1%, 1년 전 대비 −6.4%, 국토교통부 주택통계"],["미분양(10월 말)","3,420호","9월 말 3,454호에서 감소. 준공 후 미분양이 2,195호로 64.2%를 차지, 국토교통부 통계 인용 보도"],["토지거래허가구역","20.64㎢","2026년 12월 29일부터. 기존 364.19㎢에서 94.3% 축소, 광산·서·남구 13개 동만 남음"]],"proj":[["on","호남권 반도체 첨단국가산단: 438만 평(당초 250만 평에서 75% 확대) 조성안을 12/15 국무회의에서 의결, 산단 지정은 2027년 7월 예정. 전력시설 1단계 공사는 2027년 1분기, 용수관로 공사는 하반기 시작 계획"],["fight","광주 군공항 이전(산단 핵심 부지): 12/2 무안군과 1조 원 규모 지원에 합의했지만, 특별법 개정이 밀려 2027년 1월 무안 주민투표가 불투명"],["plan","광천터미널 복합개발(3조 원 규모): 12/22 지구단위계획 고시, 건축 인허가를 거쳐 2027년 착공 전망"],["on","더현대 광주(옛 전방·일신방직 부지): 지하층 공사 중, 2029년 하반기 개점 목표"],["on","광천동 재개발(5,000여 가구, 전남광주 최대): 2026년 11월 첫 공구 해체공사 착공 신고"],["plan","그랜드 스타필드 광주(어등산): 행정 절차 진행, 2030년 1단계 완공 목표"]],"pol":[["done","통합특별시 특별법: 2026년 3월 1일 국회 통과, 7월 1일 출범. 시·군 도시기본계획 승인 등 도시계획 권한 특례"],["on","토지거래허가구역 94% 해제: 국토부 12/24 공고, 12/29 시행. 남은 구역은 2028년 12월 28일까지"],["on","지역균형발전 기본 조례: 12/9 시의회 가결. 5년 단위 권역별 계획, 기반시설 배치에 균형발전지표 활용"],["on","도시계획위원회 통합: 광주·전남 위원회를 하나로 합치고 위원장을 민간에서 위촉, 새 위원 임기는 2027년 1월 1일부터"],["plan","2차 공공기관 이전: 12/23 정부 발표에서 16개 기관 배정, 혁신도시에 모으는 것이 원칙"]],"lead":"민형배 시장(더불어민주당, 2026년 7월 초대 시장 취임). 중앙정부와 같은 당"})};
 const TAGN={on:['진행','t-on'],plan:['논의·계획','t-plan'],fight:['갈등·병목','t-fight'],done:['완료','t-done']};
 const BH={
  seoul:'<path d="M4 64Q30 40 56 40Q82 40 116 64Z"/><path d="M57 40l1.5-20h3l1.5 20z"/><rect x="52" y="14" width="16" height="7" rx="2"/><rect x="59.4" y="1" width="1.2" height="13"/><rect x="8" y="34" width="10" height="30"/><rect x="20" y="28" width="10" height="36"/><rect x="96" y="30" width="11" height="34"/>',
  tokyo:'<path d="M46 64L59 5h2l13 59h-6Q60 50 52 64z"/><rect x="50" y="40" width="20" height="4"/><rect x="54" y="25" width="12" height="3"/><rect x="8" y="30" width="14" height="34"/><rect x="24" y="40" width="12" height="24"/><path d="M96 64L99 6h2l3 58z"/><rect x="95" y="24" width="10" height="4" rx="2"/>',
- busan:'<rect x="0" y="48" width="120" height="3"/><rect x="33" y="16" width="3" height="48"/><rect x="84" y="16" width="3" height="48"/><path d="M0 46Q20 40 34 17Q60 46 86 17Q100 40 120 46" fill="none" stroke="#fff" stroke-width="1.6"/><rect x="2" y="20" width="9" height="28"/><rect x="13" y="12" width="9" height="36"/>',
- osaka:'<path d="M38 64h44l-4-14H42z"/><path d="M34 50h52l-10-8H44z"/><rect x="46" y="34" width="28" height="8"/><path d="M40 34h40l-8-7H48z"/><rect x="50" y="20" width="20" height="7"/><path d="M44 20h32l-10-8H54z"/><rect x="57" y="6" width="6" height="6"/><rect x="92" y="14" width="9" height="50"/><rect x="106" y="14" width="9" height="50"/><rect x="92" y="12" width="23" height="6"/>'};
+ jngj:'<path d="M0 64Q14 36 34 34Q44 18 58 20Q72 10 84 28Q104 34 120 64Z"/><rect x="10" y="40" width="11" height="24"/><rect x="24" y="32" width="11" height="32"/><rect x="86" y="38" width="28" height="26" rx="2"/><rect x="92" y="30" width="3" height="8"/><rect x="99" y="30" width="3" height="8"/><rect x="106" y="30" width="3" height="8"/>'};
 const CK=v=>v==='jp'||v==='JP'?'jp':'kr',TG=v=>TAGN[v]||TAGN.plan,AR=a=>Array.isArray(a)?a:[];
 // 갱신 표시: 섹션이 바뀐 날 직전 판(자료실)과 비교해 바뀐 항목에 아이콘을 붙임
 let PREV={};
-const SECOF={seoul:'seoul-tokyo',tokyo:'seoul-tokyo',busan:'busan-osaka',osaka:'busan-osaka'};
+const SECOF={seoul:'seoul-tokyo',tokyo:'seoul-tokyo',jngj:'jeonnam-gwangju'};
 const JS=v=>JSON.stringify(v??null);
 const PV=sec=>PREV[sec]||null;
 const CHGD=sec=>{const d=CUR&&CUR.updated&&CUR.updated[sec];const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d||''));return m?`${+m[2]}월 ${+m[3]}일 갱신`:'최근 갱신';};
 const CHG=sec=>`<span class="chg" title="${CHGD(sec)}된 내용"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8l1.3 3.4 3.4 1.3-3.4 1.3L6 10.2 4.7 6.8 1.3 5.5l3.4-1.3z"/></svg>갱신<span class="vh"> (${CHGD(sec)})</span></span>`;
 const byKey=(arr,f)=>{const m=new Map();AR(arr).forEach(x=>m.set(f(x),JS(x)));return m;};
-const isNew=(sec,prevArr,f,x)=>{const P=PV(sec);if(!P)return false;const m=byKey(prevArr(P),f);return m.get(f(x))!==JS(x);};
+const isNew=(sec,prevArr,f,x)=>{const P=PV(sec);if(!P||!AR(prevArr(P)).length)return false;const m=byKey(prevArr(P),f);return m.get(f(x))!==JS(x);};
 const setPrev=()=>{PREV={};const U=(CUR&&CUR.updated)||{};const eds=AR(ARC).filter(e=>e&&e.C&&/^\d{4}-\d{2}-\d{2}$/.test(e.date)).sort((a,b)=>b.date.localeCompare(a.date));
   for(const sec in U){const d=String(U[sec]);const e=eds.find(x=>x.date<d);if(e)PREV[sec]=e.C;}
   renderContent(CUR);if(typeof renderBills==='function'&&bills)renderBills();};
@@ -472,39 +465,43 @@ const board=(k,city)=>{const d=Object.assign({},CITY[k],city&&city[k]||{});retur
 <h4>시장 지표</h4>${AR(d.stats).map(s=>{const n=isNew(SECOF[k],P=>AR(P.city&&P.city[k]&&P.city[k].stats),x=>x[0],s);return `<div class="stat${n?' is-new':''}"><span>${esc(s[0])}${n?CHG(SECOF[k]):''}</span><b>${esc(s[1])}</b><small>${esc(s[2])}</small></div>`;}).join('')}
 <h4>도시개발 사업</h4><ul class="lst">${AR(d.proj).map(p=>{const n=isNew(SECOF[k],P=>AR(P.city&&P.city[k]&&P.city[k].proj),x=>x[1],p);return `<li${n?' class="is-new"':''}><span class="tag ${TG(p[0])[1]}">${TG(p[0])[0]}</span>${esc(p[1])}${n?CHG(SECOF[k]):''}</li>`;}).join('')}</ul>
 <h4>진행 중인 정책</h4><ul class="lst">${AR(d.pol).map(p=>{const n=isNew(SECOF[k],P=>AR(P.city&&P.city[k]&&P.city[k].pol),x=>x[1],p);return `<li${n?' class="is-new"':''}><span class="tag ${TG(p[0])[1]}">${TG(p[0])[0]}</span>${esc(p[1])}${n?CHG(SECOF[k]):''}</li>`;}).join('')}</ul>
-<div class="leader"><i class="rd" style="--c:var(--${CK(CITY[k].c)});width:22px;height:22px;border-width:5px"></i><span>${esc(d.lead)}${PV(SECOF[k])&&JS(PV(SECOF[k]).city&&PV(SECOF[k]).city[k]&&PV(SECOF[k]).city[k].lead)!==JS(d.lead)?CHG(SECOF[k]):''}</span></div></div></article>`;};
+<div class="leader"><i class="rd" style="--c:var(--${CK(CITY[k].c)});width:22px;height:22px;border-width:5px"></i><span>${esc(d.lead)}${PV(SECOF[k])&&PV(SECOF[k]).city&&PV(SECOF[k]).city[k]&&JS(PV(SECOF[k]).city&&PV(SECOF[k]).city[k]&&PV(SECOF[k]).city[k].lead)!==JS(d.lead)?CHG(SECOF[k]):''}</span></div></div></article>`;};
 
 
 
 const SEED_BILLS=[
+{"id":"kr-jngj-act","country":"KR","scope":"전남광주","title":"전남광주통합특별시 설치를 위한 특별법","summary":"광주광역시와 전라남도를 합쳐 통합특별시를 두는 법. 2026년 3월 1일 국회를 통과했고 7월 1일 특별시가 출범했습니다. 시장·군수의 도시·군기본계획을 통합특별시장이 승인하고 역세권 개발의 건폐율·용적률을 완화할 수 있는 특례를 담았습니다.","stage":4,"impact":"도시계획 권한이 지역으로 옮겨져 개발 절차 단축 기대","updated":"2026-07-01","source":"https://biz.heraldcorp.com/article/10684851","logged":"2026-12-27"},
+{"id":"kr-jngj-airbase","country":"KR","scope":"전남광주","title":"광주 군공항 이전 특별법 개정안","summary":"대체 군사시설이 완공되기 전에 기존 부지를 먼저 넘겨받는 특례와 이전 지역 재정지원 근거를 담았습니다. 12/7 국방위, 12/8 법사위를 통과했지만 여야 대치로 본회의에 오르지 못했고, 민주당은 1월 8일까지인 임시국회에서 처리할 방침입니다.","stage":2,"impact":"반도체 산단 부지 확보 시점을 좌우","updated":"2026-12-13","source":"https://biz.heraldcorp.com/article/10967659","logged":"2026-12-27"},
+{"id":"kr-jngj-act-sandan","country":"KR","scope":"전남광주","title":"통합특별시 특별법 개정안(국가산단 전환 특례)","summary":"통합특별시장이 요청하면 국토교통부장관이 일반산단을 국가산단으로 바꿀 수 있게 하는 개정안. 12월 1일 조계원 의원 등 10인이 발의했고 율촌 산단이 대상으로 거론됩니다.","stage":1,"impact":"동부권 산업용지 확충 기대","updated":"2026-12-01","source":"https://www.sisamagazine.co.kr/article/1000000001256","logged":"2026-12-27"},
+{"id":"kr-jngj-balance-ord","country":"KR","scope":"전남광주","title":"지역균형발전 기본 조례","summary":"12월 9일 시의회 본회의에서 재석 76명 중 찬성 74명으로 가결됐습니다. 5년 단위 권역별 균형발전계획을 세우고, 균형발전지표를 도로·공원 같은 기반시설 배치 기준으로 씁니다. 공포·시행일은 확인되지 않아 의결 단계로 둡니다.","stage":3,"impact":"27개 시·군·구의 기반시설 투자 순서에 영향","updated":"2026-12-09","source":"https://www.jnilbo.com/news/articleView.html?idxno=90000091511","logged":"2026-12-27"},
+{"id":"kr-jngj-ltz","country":"KR","scope":"전남광주","title":"반도체 산단 주변 토지거래허가구역 94% 해제","summary":"국토부가 12월 24일 허가구역을 364.19㎢에서 20.64㎢로 줄인다고 공고했습니다. 동구·북구·나주·장성·화순은 모두 풀리고 광산·서·남구 13개 동만 2028년 12월 28일까지 남습니다. 시행일이 12월 29일이라 의결 단계로 둡니다.","stage":3,"impact":"해제 지역 토지 거래 회복, 투기 과열 시 재지정 가능성","updated":"2026-12-24","source":"https://www.namdonews.com/news/articleView.html?idxno=933150","logged":"2026-12-27"},
+{"id":"kr-jngj-chip-sandan","country":"KR","scope":"전남광주","title":"호남권 반도체 첨단국가산단 조성안","summary":"12월 15일 국무회의가 산단 규모를 250만 평에서 438만 평으로 넓히는 조성안을 의결했습니다. 예비타당성조사 면제 절차를 밟고 있고 산단 지정은 2027년 7월 예정입니다.","stage":3,"impact":"광산·서구 일대 개발 기대와 주택 수요 증가","updated":"2026-12-22","source":"https://www.sidae.com/article/2026122312332785218","logged":"2026-12-27"},
+{"id":"kr-jngj-gwangcheon","country":"KR","scope":"전남광주","title":"광천터미널 일원 지구단위계획 변경","summary":"12월 22일 고시로 터미널·백화점·주상복합 복합개발의 도시계획이 확정됐습니다. 복합시설 용지는 용적률 700% 이하가 적용되고 건축 인허가가 남아 있습니다.","stage":4,"impact":"서구 도심 고밀 개발과 주상복합 공급","updated":"2026-12-22","source":"https://biz.heraldcorp.com/article/10977436","logged":"2026-12-27"},
 {id:'kr-dojeong',country:'KR',scope:'국가',title:'도시 및 주거환경정비법 개정안',summary:'재건축·재개발 절차 단축과 공공 지원 확대. 2026년 2월 국토위를 통과했지만 본회의는 아직이며, 12월 임시국회 처리를 추진합니다.',stage:2,impact:'중장기 공급 확대, 단기 효과는 제한적',updated:'2026-12-03',source:'https://www.fnnews.com/news/202612030949398249'},
 {id:'kr-jaejeongbi',country:'KR',scope:'국가',title:'도시재정비 촉진을 위한 특별법 개정안',summary:'재정비촉진지구 사업 속도를 높이는 개정. 도시정비법과 함께 연내 처리를 목표로 합니다.',stage:1,impact:'도심 공급 기반',updated:'2026-12-03',source:'https://www.fnnews.com/news/202612030949398249'},
 {id:'kr-yongsan',country:'KR',scope:'서울',title:'용산공원 조성 특별법 개정안',summary:'공원 부지 일부를 주택 공급에 쓸 수 있게 하는 내용. 서울시가 반대합니다.',stage:1,impact:'상징적 공급 신호, 정부-서울시 갈등 변수',updated:'2026-12-03',source:'https://www.fnnews.com/news/202612030949398249'},
 {id:'kr-97',country:'KR',scope:'국가',title:'9·7 공급대책 후속 6법',summary:'노후청사·학교용지 복합개발법, 빈 건축물 정비법 제정과 공공주택특별법 등 개정. 도심 공공주택 복합사업 기한을 2029년 말까지 연장합니다.',stage:3,impact:'공공 주도 도심 공급 확대',updated:'2026-08-20',source:'https://www.korea.kr/news/policyNewsView.do?newsId=148970409'},
 {id:'kr-1015',country:'KR',scope:'서울',title:'10·15 대책: 서울 전역 규제지역·토지거래허가구역',summary:'서울 전역을 규제지역과 토지거래허가구역으로 묶은 행정조치. 실거주 의무로 갭투자를 막습니다.',stage:4,impact:'거래량 감소, 11월 말 상승세 멈춤',updated:'2026-12-11',source:'https://www.seoul.go.kr/news/news_report.do?nttNo=468623'},
-{id:'kr-busan-hub',country:'KR',scope:'부산',title:'부산 글로벌허브도시 특별법',summary:'부산을 물류·금융·디지털 거점으로 키우는 특례 법안. 여야 공동 발의 뒤 국회에 계류 중이며 2026년 상반기 입법 촉구가 이어졌습니다.',stage:1,impact:'통과 시 북항·가덕도 일대 개발 기대 반영',updated:'2026-04-06',source:'https://mobile.newsis.com/view/NISX20260406_0003579160'},
 {id:'jp-land',country:'JP',scope:'국가',title:'안보상 중요 토지 취득 허가제 법안',summary:'무인 국경 낙도와 주요 시설 주변 약 1km를 허가 구역으로 지정해 국적과 관계없이 사전 허가를 받게 합니다. 중의원을 통과했습니다.',stage:2,impact:'도심 주택시장 직접 영향은 작음, 해외 자본 심리에 영향',updated:'2026-12-07',source:'https://japantoday.com/category/politics/Onoda-vows-to-speed-up-land-purchase-law-changes-after-panel-proposals'},
 {id:'jp-tokyo-flip',country:'JP',scope:'도쿄',title:'분양 맨션 단기 전매 억제',summary:'지요다구가 용적률 완화 단지에 인도 후 5년 전매 금지를 요청했고, 부동산협회 회원사가 자율 억제책을 시작했습니다.',stage:4,impact:'투기 수요 일부 억제, 가격 효과는 논쟁 중',updated:'2026-07-02',source:'https://www.nomu.com/cre-navi/trend/20260702.html'},
-{id:'jp-flip-tax',country:'JP',scope:'국가',title:'단기 양도차익 과세 강화 검토',summary:'자민당 주택토지조사회에서 단기 매매 이익 과세와 무등록 사업자 감독을 논의했습니다.',stage:0,impact:'시행 시 도쿄 투자 수요 위축',updated:'2026-07-02',source:'https://www.nomu.com/cre-navi/trend/20260702.html'},
-{id:'jp-osaka-ir',country:'JP',scope:'오사카',title:'유메시마 IR 구역정비계획',summary:'2023년 정부 인정을 받은 통합형 리조트 계획. 2026년 7월 경미한 변경을 신고했고 12월 주민 설명회를 엽니다.',stage:4,impact:'베이 지역 재평가, 관광 수요 확대',updated:'2026-12-01',source:'https://www.city.osaka.lg.jp/hodoshiryo/irsuishin/0000688079.html'},
-{id:'jp-fukushuto',country:'JP',scope:'오사카',title:'부수도(副首都) 법안',summary:'오사카를 부수도로 두는 제도. 여당 협의가 진행 중이며 오사카 도 구상과 연결됩니다.',stage:0,impact:'행정 기능 이전 기대, 장기적 수요 요인',updated:'2026-02-24',source:'https://www.pref.osaka.lg.jp/o020030/kikaku/hatsugen/080224.html'}
+{id:'jp-flip-tax',country:'JP',scope:'국가',title:'단기 양도차익 과세 강화 검토',summary:'자민당 주택토지조사회에서 단기 매매 이익 과세와 무등록 사업자 감독을 논의했습니다.',stage:0,impact:'시행 시 도쿄 투자 수요 위축',updated:'2026-07-02',source:'https://www.nomu.com/cre-navi/trend/20260702.html'}
 ];
 
 const FACTORS=[
 ['금리','한국은행 3.25%, 2026년 들어 연이어 인상','down','일본은행 1.25%, 마이너스 금리 해제 후 단계적 인상','down'],
-['대출 규제','수도권 주담대 6억 원 한도, 규제지역 LTV 강화. 부산은 비규제','down','총량 규제 없음, 변동금리 대출이 대부분','mix'],
+['대출 규제','수도권 주담대 6억 원 한도, 규제지역(서울 전역·경기 12곳) LTV 강화','down','총량 규제 없음, 변동금리 대출이 대부분','mix'],
 ['보유·거래 세제','종부세 개편 의결: 실거주 1주택 공제 14억 원, 비거주 12억 원, 공정시장가액비율 하한 70%','mix','상속세 절세용 맨션 수요, 단기 양도 과세 검토','mix'],
-['해외 자금','외국인 토지거래허가 강화','down','엔저로 해외 투자자 매수, 도쿄·오사카 도심 집중','up'],
+['해외 자금','외국인 토지거래허가 강화','down','엔저로 해외 투자자 매수, 도쿄 도심 집중','up'],
 ['공급 제도','정비사업 특례 법안 국회 계류, 공공 복합개발 확대','up','용적률 완화 재개발로 도심 고급 공급, 건축비 상승','up'],
-['인구','출산율 0.75(2024), 수도권 쏠림, 부산 인구 감소','mix','출산율 1.15(2024), 도쿄권 전입 초과, 오사카는 관광 인구 증가','mix']];
+['인구','출산율 0.75(2024), 수도권 쏠림','mix','출산율 1.15(2024), 도쿄권 전입 초과','mix']];
 const PRESS={up:['▲ 상승 압력','up'],down:['▼ 하락 압력','down'],mix:['◆ 혼조','mix']};
 
 
 const WHO=[
 ['kr','서울','오세훈 시장','야당 시장','국민의힘, 5선. 6·3 지방선거에서 48.94% 대 48.34%로 신승. 용산공원 주택공급 등에서 정부와 부딪힙니다.',[48.94,'jp',48.34,'kr'],'오세훈 48.94 · 정원오 48.34'],
-['kr','부산','전재수 시장','여당 시장','더불어민주당, 2026년 7월 취임. 50.56% 대 47.87%로 당선. 중앙정부와 공조해 해양수도·신공항 사업 속도를 내겠다는 구상입니다.',[50.56,'kr',47.87,'jp'],'전재수 50.56 · 박형준 47.87'],
 ['jp','도쿄','고이케 유리코 지사','무소속','2024년 3선. 맨션 급등은 구와 업계가 먼저 대응했고, 도 차원의 전매 규제는 아직 없습니다.',null,''],
-['jp','오사카','요시무라 지사·요코야마 시장','연립 여당','일본유신회. 유신이 다카이치 내각의 연립 파트너라 부수도 법안과 IR 추진력이 큽니다.',null,'']];
+["kr","전남광주","민형배 시장","여당 시장","더불어민주당, 2026년 7월 초대 통합특별시장 취임. 6·3 지방선거에서 79.01%로 당선. 반도체 국가산단과 군공항 이전에서 중앙정부와 손발을 맞추지만, 군공항 특별법 개정안은 국회 여야 대치로 본회의 처리가 밀려 있습니다.",[79.01,"kr",11.68,"jp"],"민형배 79.01 · 이정현 11.68"]];
+
 
 
 const PAST=[
@@ -512,11 +509,6 @@ const PAST=[
 ['대출 규제','1990년 3월 부동산 대출 총량규제로 돈줄을 한 번에 차단','6·27 대출 한도, 10·15 서울 전역 토지거래허가','방향은 같지만 강도는 약함'],
 ['가격','6대 도시 상업지 땅값이 고점 이후 80% 넘게 하락','실거래가 1년 새 15.5% 상승(8월) 뒤 11월 말 주간 하락 전환','급등 뒤 숨 고르기는 닮았음. 급락으로 이어질지는 금리와 대출 규제 강도가 관건'],
 ['인구','생산가능인구 정점(1995년) 직전','인구 정점은 2020년, 출산율 세계 최저','장기 수요 위험은 한국이 더 큼']];
-const PAST2=[
-['인구','시 인구 270만 명대를 유지','1990년대 380만 명대에서 지금은 320만 명대로 감소','부산의 수요 기반이 더 약함'],
-['반등 동력','해외 관광객, 2025 엑스포, 유메시마 IR','가덕도신공항, 북항, 해양 공공기관·기업 이전','오사카는 민간·해외 수요, 부산은 공공 사업 의존'],
-['도심 재생','우메키타: 철도 화물역 부지를 공원과 복합개발로','북항: 항만 부지를 친수공간과 복합개발로','구조가 닮아 우메키타가 북항의 선행 지표'],
-['행정 구조','부수도 법안·오사카 도 구상','글로벌허브도시 특별법·해양수도','둘 다 중앙의 특례 입법이 관건']];
 const trow=(p,h)=>`<tr><td data-l="${h[0]}"><b>${p[0]}</b></td><td data-l="${h[1]}">${p[1]}</td><td data-l="${h[2]}">${p[2]}</td><td data-l="${h[3]}">${p[3]}</td></tr>`;
 
 
@@ -524,52 +516,47 @@ const trow=(p,h)=>`<tr><td data-l="${h[0]}"><b>${p[0]}</b></td><td data-l="${h[1
 const FC=[
 ['kr','서울',[['기본',50,'고가 단지 약세, 외곽 강세로 전체는 보합권 고원. 토지거래허가로 거래는 적음.'],['상방',30,'정비법 지연과 금리 동결 시 전세 불안과 함께 재가속.'],['하방',20,'추가 인상과 규제 강화로 거래 절벽 뒤 5~10% 조정.']]],
 ['jp','도쿄',[['기본',55,'일본은행 1.5% 안팎, 신축은 높은 가격에서 횡보.'],['상방',25,'엔저와 해외 자금 지속, 건축비 상승으로 도심 고급 신축 추가 상승.'],['하방',20,'금리 2% 접근, 단기 양도 과세 도입 시 투자용 조정.']]],
-['kr','부산',[['기본',55,'전체 보합 지속. 해운대·수영 등 동부산만 국지적 상승.'],['상방',20,'특별법 통과와 신공항 공정 가시화로 상승이 확산.'],['하방',25,'강서·사상 입주 물량과 미분양으로 서부산 하락.']]],
-['jp','오사카',[['기본',50,'우메다·나카노시마 고급 신축 강세, 시 평균은 공급 따라 등락.'],['상방',30,'IR 공정 진척과 관광 호조로 베이 지역 재평가.'],['하방',20,'금리 상승과 관광 둔화로 투자 수요 위축.']]]];
+["kr","전남광주",[["기본",50,"산단 기대는 광산·서구 등 일부에 머물고, 준공 후 미분양 부담으로 전체는 약보합."],["상방",25,"군공항 이전 확정과 2027년 7월 산단 지정이 순조로우면 광주권부터 상승 확산."],["하방",25,"특별법·주민투표 지연과 전남 시·군의 입주·미분양이 겹치면 하락 폭 확대."]]]];
+
 
 const CAL=[
 ['2026.12 중순','JP','국회 회기 말: 중요 토지 취득 허가제 법안 성립 여부'],
-['2026.12.21·23','JP','오사카 IR 주민 설명회'],
 ['2026.12 하순','KR','12월 임시국회: 도시정비법·재정비촉진법 처리 시도'],
 ['2027.1','KR','한국은행 금통위: 3.25%에서 추가 인상 여부'],
 ['2027.1','JP','일본은행 금융정책결정회의'],
-['2027 봄','JP','우메키타 공원 전면 개원, 2027년도 전체 개장'],
-['2027','KR','부산 북항 2단계 항만시설 이전 목표'],
-['2028.4','KR','제23대 총선: 부동산 민심 분수령'],
-['2029.12','KR','가덕도신공항 개항 목표']];
+['2027.7','KR','호남권 반도체 국가산단 지정 예정'],
+['2028.4','KR','제23대 총선: 부동산 민심 분수령']];
 
 
 // 노선도 지도
 const ms=document.getElementById('maps');
-const ST={seoul:[.14,.24,'kr','서울','−0.01%','11월 말 주간 하락 전환'],busan:[.30,.72,'kr','부산','0.00%','주택 매매 보합(4월)'],osaka:[.64,.70,'jp','오사카','−5.3%','중고 맨션 성약가 9월'],tokyo:[.88,.30,'jp','도쿄','1억 2,937만 엔','23구 신축 10월 −15.5%']};
+const ST={seoul:[.14,.24,'kr','서울','−0.01%','11월 말 주간 하락 전환'],jngj:[.22,.74,'kr','전남광주',"−0.04%","12월 셋째 주(12/21 기준) 5주 연속 하락"],tokyo:[.88,.30,'jp','도쿄','1억 2,937만 엔','23구 신축 10월 −15.5%']};
 const drawMap=()=>{
   const W=ms.clientWidth,H=ms.clientHeight;if(!W||!H)return;
-  const n=W<560,P=k=>[ST[k][0]*W,ST[k][1]*H];
-  const [sx,sy]=P('seoul'),[bx,by]=P('busan'),[ox,oy]=P('osaka'),[tx,ty]=P('tokyo');
+  const n=W<560,P=k=>[ST[k][0]*W,(n&&k==='tokyo'?.52:ST[k][1])*H];
+  const [sx,sy]=P('seoul'),[bx,by]=P('jngj'),[tx,ty]=P('tokyo');
   let o='';
   o+=`<path d="M${W*.15} ${-20} C ${W*.10} ${H*.4}, ${W*.2} ${H*.8}, ${W*.31} ${H+20}" stroke="var(--land)" stroke-width="${Math.min(W*.2,150)}" fill="none" stroke-linecap="round"/>`;
   o+=`<path d="M${W*.55} ${H+30} C ${W*.68} ${H*.72}, ${W*.84} ${H*.5}, ${W*.97} ${-10}" stroke="var(--land)" stroke-width="${Math.min(W*.18,140)}" fill="none" stroke-linecap="round"/>`;
-  const c1=[W*.5,-H*.12],c2=[W*.47,H*.5];
+  const c1=[W*.5,-H*.02];
   o+=`<path class="flow" d="M${sx} ${sy} Q ${c1[0]} ${c1[1]} ${tx} ${ty}" stroke="var(--fc)" stroke-width="3" stroke-dasharray="6 4" fill="none"/>`;
-  o+=`<path class="flow" d="M${bx} ${by} Q ${c2[0]} ${c2[1]} ${ox} ${oy}" stroke="var(--fc)" stroke-width="3" stroke-dasharray="6 4" fill="none"/>`;
   const mid=(a,c,b)=>[.25*a[0]+.5*c[0]+.25*b[0],.25*a[1]+.5*c[1]+.25*b[1]];
   const pill=(p,t)=>{const w=t.length*13+22;return `<rect x="${p[0]-w/2}" y="${p[1]-14}" width="${w}" height="28" rx="14" fill="var(--bg)" stroke="var(--fc)" stroke-width="2"/><text class="pill" x="${p[0]}" y="${p[1]+5}" text-anchor="middle">${t}</text>`;};
   const kBend=[sx,sy+(by-sy)*.45];
   o+=`<polyline points="${sx},${sy} ${kBend[0]},${kBend[1]} ${bx},${by}" stroke="var(--kr)" stroke-width="9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>`;
-  const jBend=n?[tx,oy]:[ox+(tx-ox)*.18,ty];
-  o+=`<polyline points="${tx},${ty} ${jBend[0]},${jBend[1]} ${ox},${oy}" stroke="var(--jp)" stroke-width="9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>`;
-  const dj=[(kBend[0]+bx)/2,(kBend[1]+by)/2],nj=[(jBend[0]+ox)/2,(jBend[1]+oy)/2];
-  o+=`<circle cx="${dj[0]}" cy="${dj[1]}" r="5" fill="var(--bg)" stroke="var(--kr)" stroke-width="3"/>${n?'':`<text class="cap" x="${dj[0]+12}" y="${dj[1]+4}">대전</text>`}`;
-  o+=`<circle cx="${nj[0]}" cy="${nj[1]}" r="5" fill="var(--bg)" stroke="var(--jp)" stroke-width="3"/>${n?'':`<text class="cap" x="${nj[0]+12}" y="${nj[1]+4}">나고야</text>`}`;
-  o+=pill(mid([sx,sy],c1,[tx,ty]),'서울 × 도쿄')+pill(mid([bx,by],c2,[ox,oy]),'부산 × 오사카');
+  o+=`<line x1="${tx-(n?26:60)}" y1="${ty}" x2="${tx+(n?26:60)}" y2="${ty}" stroke="var(--jp)" stroke-width="9" stroke-linecap="round"/>`;
+  const dj=[(kBend[0]+bx)/2,(kBend[1]+by)/2];
+  o+=`<circle cx="${dj[0]}" cy="${dj[1]}" r="5" fill="var(--bg)" stroke="var(--kr)" stroke-width="3"/>${n?'':`<text class="cap" x="${dj[0]+12}" y="${dj[1]+4}">익산</text>`}`;
+  o+=pill(mid([sx,sy],c1,[tx,ty]),'서울 × 도쿄');
+  const wrap=(t,m)=>String(t).split(' ').reduce((a,w)=>{const l=a[a.length-1];if(l&&(l+' '+w).length<=m)a[a.length-1]=l+' '+w;else a.push(w);return a;},[]);
   const lab=(k,mode)=>{const [x,y]=P(k),s=ST[k],col=`var(--${s[2]})`;let r=`<circle cx="${x}" cy="${y}" r="${n?11:14}" fill="var(--bg)" stroke="${col}" stroke-width="${n?5:6}"/>`;
-    const lines=[[s[3],'nm',''],[s[4],'st',`fill:var(--${s[2]}t)`],[s[5],'cap','']];const wMax=Math.max(...lines.map(l=>l[0].length))*(n?12:14);
+    const lines=[[s[3],'nm',''],[s[4],'st',`fill:var(--${s[2]}t)`],...wrap(s[5],n?13:99).map(x=>[x,'cap',''])];const wMax=Math.max(...lines.map(l=>l[0].length))*(n?12:14);
     let ax,ay,anc;
     if(mode==='right'){ax=x+(n?18:24);ay=y-8;anc='start';if(ax+wMax>W-6){ax=W-6;anc='end';}}
     else if(mode==='left'){ax=x-(n?18:24);ay=y-8;anc='end';}
     else{ax=Math.min(Math.max(x,wMax/2+6),W-wMax/2-6);ay=y+(n?30:36);anc='middle';}
     lines.forEach((l,i)=>{r+=`<text class="${l[1]}" x="${ax}" y="${ay+i*(n?17:20)}" text-anchor="${anc}" style="${l[2]}">${esc(l[0])}</text>`;});return r;};
-  o+=lab('seoul','right')+lab('busan','below')+lab('osaka','below')+lab('tokyo',n?'left':'below');
+  o+=lab('seoul','right')+lab('jngj','right')+lab('tokyo',n?'left':'below');
   ms.innerHTML=o;
 };
 const roMap=new ResizeObserver(drawMap);roMap.observe(ms);
@@ -580,12 +567,13 @@ const SEED={asof:'2026-12-11',label:'2026년 12월 11일 판',
   hero:{h1:$1('.hero h1').innerHTML.split(/<br\s*\/?>/i).map(x=>x.replace(/<[^>]+>/g,'').trim()),lede:txt('.hero .lede')},
   rates:{kr:[rateEls[0].querySelector('b').textContent,rateEls[0].querySelectorAll('span')[1].textContent],jp:[rateEls[1].querySelector('b').textContent,rateEls[1].querySelectorAll('span')[1].textContent]},
   map:Object.fromEntries(Object.entries(ST).map(([k,v])=>[k,[v[4],v[5]]])),
-  pairs:{st:{title:txt('#seoul-tokyo h2'),verdict:txt('#seoul-tokyo .verdict p')},bo:{title:txt('#busan-osaka h2'),verdict:txt('#busan-osaka .verdict p')}},
+  pairs:{st:{title:txt('#seoul-tokyo h2'),verdict:txt('#seoul-tokyo .verdict p')},jg:{title:txt('#jeonnam-gwangju h2'),verdict:txt('#jeonnam-gwangju .verdict p')}},
   city:Object.fromEntries(Object.entries(CITY).map(([k,v])=>[k,{stats:v.stats,proj:v.proj,pol:v.pol,lead:v.lead}])),
   titles:{factors:txt('#factors h2'),politics:txt('#politics h2'),past:txt('#past h2'),future:txt('#future h2')},
-  factors:FACTORS,who:WHO,past:PAST,past2:PAST2,forecast:FC,calendar:CAL};
+  factors:FACTORS,who:WHO,past:PAST,forecast:FC,calendar:CAL};
 const mergeC=(C,v)=>{C=C||{};const o=Object.assign({},SEED,C);o.hero=Object.assign({},SEED.hero,C.hero);o.rates=Object.assign({},SEED.rates,C.rates);o.map=Object.assign({},SEED.map,C.map);
-  o.pairs={st:Object.assign({},SEED.pairs.st,C.pairs&&C.pairs.st),bo:Object.assign({},SEED.pairs.bo,C.pairs&&C.pairs.bo)};o.city=Object.assign({},SEED.city,C.city);o.titles=Object.assign({},SEED.titles,C.titles);
+  o.pairs={st:Object.assign({},SEED.pairs.st,C.pairs&&C.pairs.st),jg:Object.assign({},SEED.pairs.jg,C.pairs&&C.pairs.jg)};o.city=Object.assign({},SEED.city,C.city);o.titles=Object.assign({},SEED.titles,C.titles);
+  if(C.city&&!C.city.jngj){delete o.city.jngj;delete o.map.jngj;delete o.pairs.jg;} // 전남광주를 다루기 전의 보관본
   if(v&&v.asof)o.asof=String(v.asof);if(v&&v.label)o.label=String(v.label);return o;};
 let CUR=SEED;
 const setT=(s,v)=>{const e=$1(s);if(e&&v!=null)e.textContent=String(v);};
@@ -595,22 +583,21 @@ const renderContent=C=>{CUR=C;
   $1('.hero h1').innerHTML=AR(C.hero.h1).map(esc).join('<br>');setT('.hero .lede',C.hero.lede);
   {const P=PV('overview');if(P&&(JS(P.hero&&P.hero.h1)!==JS(C.hero.h1)||JS(P.hero&&P.hero.lede)!==JS(C.hero.lede)))$1('.hero .lede').insertAdjacentHTML('beforeend',CHG('overview'));}
   [['kr',0],['jp',1]].forEach(([k,i])=>{const r=C.rates[k];if(r&&rateEls[i]){rateEls[i].querySelector('b').textContent=String(r[0]);rateEls[i].querySelectorAll('span')[1].textContent=String(r[1]);const P=PV('overview');if(P&&JS(P.rates&&P.rates[k])!==JS(r))rateEls[i].querySelectorAll('span')[1].insertAdjacentHTML('beforeend',CHG('overview'));}});
-  for(const k in ST){const m=C.map[k];if(m){const P=PV('mapband');ST[k][4]=String(m[0])+(P&&JS(P.map&&P.map[k])!==JS(m)?' ✦':'');ST[k][5]=String(m[1]);}}drawMap();
+  for(const k in ST){const m=C.map[k];if(m){const P=PV('mapband');ST[k][4]=String(m[0])+(P&&P.map&&P.map[k]&&JS(P.map&&P.map[k])!==JS(m)?' ✦':'');ST[k][5]=String(m[1]);}}drawMap();
   setT('#seoul-tokyo .sign h2',C.pairs.st.title);setT('#seoul-tokyo .verdict p',C.pairs.st.verdict);{const P=PV('seoul-tokyo');if(P&&JS(P.pairs&&P.pairs.st)!==JS(C.pairs.st))$1('#seoul-tokyo .verdict p').insertAdjacentHTML('beforeend',CHG('seoul-tokyo'));}
-  setT('#busan-osaka .sign h2',C.pairs.bo.title);setT('#busan-osaka .verdict p',C.pairs.bo.verdict);{const P=PV('busan-osaka');if(P&&JS(P.pairs&&P.pairs.bo)!==JS(C.pairs.bo))$1('#busan-osaka .verdict p').insertAdjacentHTML('beforeend',CHG('busan-osaka'));}
+  if(C.pairs.jg){setT('#jeonnam-gwangju .sign h2',C.pairs.jg.title);setT('#jeonnam-gwangju .verdict p',C.pairs.jg.verdict);const P=PV('jeonnam-gwangju');if(P&&P.pairs&&P.pairs.jg&&JS(P.pairs.jg)!==JS(C.pairs.jg))$1('#jeonnam-gwangju .verdict p').insertAdjacentHTML('beforeend',CHG('jeonnam-gwangju'));}
   document.getElementById('pair1').innerHTML=board('seoul',C.city)+board('tokyo',C.city);
-  document.getElementById('pair2').innerHTML=board('busan',C.city)+board('osaka',C.city);
+  document.getElementById('jgboard').innerHTML=board('jngj',C.city);
   setT('#factors .sign h2',C.titles.factors);setT('#politics .sign h2',C.titles.politics);setT('#past .sign h2',C.titles.past);setT('#future .sign h2',C.titles.future);
   document.getElementById('factbody').innerHTML=AR(C.factors).map(f=>{const n=isNew('factors',P=>P.factors,x=>x[0],f);return `<tr${n?' class="is-new"':''}><td data-l="변수"><b>${esc(f[0])}</b>${n?CHG('factors'):''}</td><td data-l="한국">${esc(f[1])}</td><td data-l="한국 압력"><span class="arrow ${PR(f[2])[1]}">${PR(f[2])[0]}</span></td><td data-l="일본">${esc(f[3])}</td><td data-l="일본 압력"><span class="arrow ${PR(f[4])[1]}">${PR(f[4])[0]}</span></td></tr>`;}).join('');
   document.getElementById('who').innerHTML=AR(C.who).map(w=>{const v=Array.isArray(w[5])?w[5]:null;const n=isNew('politics',P=>P.who,x=>x[2],w);return `<article class="who${n?' is-new':''}" style="--c:var(--${CK(w[0])})"><div class="small">${esc(w[1])}${n?CHG('politics'):''}</div><h3>${esc(w[2])}</h3><span class="rel">${esc(w[3])}</span>${v?`<div class="vote" aria-label="${esc(w[6])}"><div style="width:${NUM(v[0])}%;background:var(--${CK(v[1])})"></div><div style="width:${Math.max(0,100-NUM(v[0])-NUM(v[2]))}%;background:var(--line)"></div><div style="width:${NUM(v[2])}%;background:var(--${CK(v[3])})"></div></div><div class="small">${esc(w[6])}</div>`:''}<p>${esc(w[4])}</p></article>`;}).join('');
   document.getElementById('pastbody').innerHTML=AR(C.past).map(p=>trw(p,['항목','도쿄 1989~1991','서울 2025~2026','판단'],isNew('past',P=>P.past,x=>x[0],p))).join('');
-  document.getElementById('past2body').innerHTML=AR(C.past2).map(p=>trw(p,['항목','오사카','부산','판단'],isNew('past',P=>P.past2,x=>x[0],p))).join('');
-  document.getElementById('fc4').innerHTML=AR(C.forecast).map(f=>{const P=PV('future'),pf=P&&AR(P.forecast).find(x=>x[1]===f[1]);return `<article class="who" style="--c:var(--${CK(f[0])})"><h3>${esc(f[1])}</h3>${AR(f[2]).map(r=>{const n=!!P&&(!pf||JS(AR(pf[2]).find(x=>x[0]===r[0]))!==JS(r));return `<div class="sc${n?' is-new':''}"><b>${NUM(r[1])}%</b><div><strong>${esc(r[0])}</strong>${n?CHG('future'):''}<div class="bar"><div style="width:${NUM(r[1])}%"></div></div><div class="small">${esc(r[2])}</div></div></div>`;}).join('')}</article>`;}).join('');
+  document.getElementById('fc4').innerHTML=AR(C.forecast).map(f=>{const P=PV('future'),pf=P&&AR(P.forecast).find(x=>x[1]===f[1]);return `<article class="who" style="--c:var(--${CK(f[0])})"><h3>${esc(f[1])}</h3>${AR(f[2]).map(r=>{const n=!!pf&&(JS(AR(pf[2]).find(x=>x[0]===r[0]))!==JS(r));return `<div class="sc${n?' is-new':''}"><b>${NUM(r[1])}%</b><div><strong>${esc(r[0])}</strong>${n?CHG('future'):''}<div class="bar"><div style="width:${NUM(r[1])}%"></div></div><div class="small">${esc(r[2])}</div></div></div>`;}).join('')}</article>`;}).join('');
   document.getElementById('cal').innerHTML=AR(C.calendar).map(c=>{const k=CK(c[1]).toUpperCase(),P=PV('future'),n=!!P&&!AR(P.calendar).some(x=>JS(x)===JS(c));return `<li${n?' class="is-new"':''}><time>${esc(c[0])}</time><div><span class="flag ${k}">${FLAG[k]}</span> ${esc(c[2])}${n?CHG('future'):''}</div></li>`;}).join('');if(window.__renderUpd)window.__renderUpd();};
 renderContent(SEED);
 
 // 섹션별 마지막 갱신일: content.json의 updated와 최신 브리핑 날짜로 표시
-const SECNAME={overview:'첫 화면','mapband':'노선도','seoul-tokyo':'서울 × 도쿄','busan-osaka':'부산 × 오사카',brief:'정보팀 브리핑',bills:'법안·조례',factors:'국가 변수',politics:'도시와 정치',past:'과거 비교',future:'미래 예측',archive:'자료실'};
+const SECNAME={overview:'첫 화면','mapband':'노선도','seoul-tokyo':'서울 × 도쿄','jeonnam-gwangju':'전남광주',brief:'정보팀 브리핑',bills:'법안·조례',factors:'국가 변수',politics:'도시와 정치',past:'과거 비교',future:'미래 예측',archive:'자료실'};
 let BRIEF_LATEST='';
 const KD=d=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d||''));return m?`${+m[2]}월 ${+m[3]}일`:String(d||'');};
 const renderUpd=()=>{const U=Object.assign({},(CUR&&CUR.updated)||{});if(BRIEF_LATEST)U.brief=BRIEF_LATEST;if(CUR&&/^\d{4}-\d{2}-\d{2}$/.test(String(CUR.asof)))U.archive=String(CUR.asof);
@@ -634,13 +621,13 @@ const docBlocks=C=>{const B=[],P=(t,x)=>B.push({t,x:String(x??'')}),T=(head,rows
   P('title','한일 도시정책 연구소 섹션 보관본');P('meta',`기준일 ${C.asof}${C.label?' · '+C.label:''}`);
   P('h2','첫 화면 요약');P('lead',AR(C.hero.h1).join(' '));P('p',C.hero.lede);
   T(['금리','수치','설명'],[['한국은행 기준금리',...AR(C.rates.kr)],['일본은행 정책금리',...AR(C.rates.jp)]]);
-  P('h2','네 도시 핵심 수치');T(['도시','수치','설명'],['seoul','tokyo','busan','osaka'].map(k=>[CITY[k].name,...AR(C.map[k])]));
-  for(const [pk,ks] of [['st',['seoul','tokyo']],['bo',['busan','osaka']]]){P('h2',C.pairs[pk].title);P('note','비교 판정: '+C.pairs[pk].verdict);
+  P('h2','도시 핵심 수치');T(['도시','수치','설명'],['seoul','tokyo','jngj'].filter(k=>C.map[k]).map(k=>[CITY[k].name,...AR(C.map[k])]));
+  for(const [pk,ks] of [['st',['seoul','tokyo']],['jg',['jngj']]]){if(!C.pairs[pk])continue;P('h2',C.pairs[pk].title);P('note',(pk==='st'?'비교 판정: ':'핵심 정리: ')+C.pairs[pk].verdict);
     for(const k of ks){const d=Object.assign({},CITY[k],C.city[k]);P('h3',CITY[k].name);T(['시장 지표','수치','설명'],d.stats);
       P('h4','도시개발 사업');AR(d.proj).forEach(p=>P('li',`[${TG(p[0])[0]}] ${p[1]}`));P('h4','진행 중인 정책');AR(d.pol).forEach(p=>P('li',`[${TG(p[0])[0]}] ${p[1]}`));P('p','리더: '+d.lead);}}
   P('h2',C.titles.factors);T(['변수','한국','압력','일본','압력'],AR(C.factors).map(f=>[f[0],f[1],PR(f[2])[0],f[3],PR(f[4])[0]]));
   P('h2',C.titles.politics);AR(C.who).forEach(w=>{P('h3',`${w[1]} · ${w[2]} (${w[3]})`);if(w[6])P('p',w[6]);P('p',w[4]);});
-  P('h2',C.titles.past);P('h3','서울 2025~2026 대 도쿄 1989~1991');T(['항목','도쿄 1989~1991','서울 2025~2026','판단'],C.past);P('h3','부산 대 오사카');T(['항목','오사카','부산','판단'],C.past2);
+  P('h2',C.titles.past);P('h3','서울 2025~2026 대 도쿄 1989~1991');T(['항목','도쿄 1989~1991','서울 2025~2026','판단'],C.past);
   P('h2',C.titles.future);AR(C.forecast).forEach(f=>{P('h3',f[1]);T(['시나리오','확률','내용'],AR(f[2]).map(r=>[r[0],NUM(r[1])+'%',r[2]]));});
   P('h3','주목할 일정');T(['시기','나라','내용'],AR(C.calendar).map(c=>[c[0],FLAG[CK(c[1]).toUpperCase()],c[2]]));
   P('meta','확률은 이 사이트 자료를 근거로 한 연구 추정이며 투자 조언이 아닙니다. 출처 링크는 사이트의 각 항목에 있습니다.');return B;};
@@ -800,7 +787,7 @@ const skyband=sv=>{
   let seed=H*7+W;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
   const f=n=>(+n).toFixed(1),s=H/100,g=H-2,set=sv.dataset.set,an=x=>RM?'':x,nar=W<620;
   const F=v=>`style="fill:var(${v})"`,R=(x,y,w,h,v,e='')=>`<rect x="${f(x)}" y="${f(y)}" width="${f(w)}" height="${f(h)}" ${F(v)}${e}/>`;
-  const side=x=>x<W/2,BK=x=>side(x)?'--k1':'--j1',FR=x=>side(x)?'--k2':'--j2',DK=x=>side(x)?'--k3':'--j3';
+  const side=x=>set==='jg'||x<W/2,BK=x=>side(x)?'--k1':'--j1',FR=x=>side(x)?'--k2':'--j2',DK=x=>side(x)?'--k3':'--j3';
   let o='';
   // 뒤쪽 건물
   for(let x=-4;x<W;){const w=(16+rnd()*26)*s,h=(22+rnd()*34)*s;o+=R(x,g-h,w,h,BK(x+w/2));
@@ -815,11 +802,8 @@ const skyband=sv=>{
       for(const [a,b2] of [[.48,.53],[.76,.8]])q+=`<path d="M${f(x-Lw(a))} ${f(g-T*a)}L${f(x-Lw(b2))} ${f(g-T*b2)}H${f(x+Lw(b2))}L${f(x+Lw(a))} ${f(g-T*a)}Z" fill="#fff" opacity=".85"/>`;return q;},
     skytree:(x,c)=>`<path d="M${f(x-7*s)} ${g}L${f(x-1*s)} ${f(g-94*s)}h${f(2*s)}L${f(x+7*s)} ${g}Z" ${F(c)}/>`+R(x-5*s,g-60*s,10*s,5*s,c,` rx="${f(2.5*s)}"`)+R(x-3.5*s,g-76*s,7*s,4*s,c,` rx="${f(2*s)}"`),
     offices:(x,c,n=4)=>{let q='';for(let i=0;i<n;i++){const w=(12+rnd()*12)*s,h=(30+rnd()*40)*s;q+=R(x,g-h,w,h,c)+R(x+w*.65,g-h,w*.35,h,'--bg',' opacity=".18"');x+=w+3*s;}return q;},
-    gwangan:(x0,x1,c)=>{const w=x1-x0,a=x0+w*.28,b=x0+w*.72,ty=g-58*s,dy=g-16*s;let q=R(x0,dy,w,3*s,c)+R(a-2*s,ty,4*s,g-ty,c)+R(b-2*s,ty,4*s,g-ty,c);
-      q+=`<path d="M${f(x0)} ${f(dy-2*s)}Q${f((x0+a)/2)} ${f(dy-14*s)} ${f(a)} ${f(ty)}Q${f((a+b)/2)} ${f(dy-4*s)} ${f(b)} ${f(ty)}Q${f((b+x1)/2)} ${f(dy-14*s)} ${f(x1)} ${f(dy-2*s)}" fill="none" style="stroke:var(${c})" stroke-width="${f(1.6*s)}"/>`;
-      for(let i=1;i<14;i++){const xx=a+(b-a)*i/14,t=i/14,yy=ty+(dy-4*s-ty)*4*t*(1-t)*.9;q+=`<line x1="${f(xx)}" y1="${f(yy)}" x2="${f(xx)}" y2="${f(dy)}" style="stroke:var(${c})" stroke-width="${f(.8*s)}"/>`;}return q;},
-    castle:(x,c)=>`<path d="M${f(x-22*s)} ${g}h${f(44*s)}l${f(-4*s)} ${f(-14*s)}h${f(-36*s)}z" ${F(c)}/><path d="M${f(x-26*s)} ${f(g-14*s)}h${f(52*s)}l${f(-10*s)} ${f(-8*s)}h${f(-32*s)}z" ${F(c)}/>`+R(x-14*s,g-30*s,28*s,8*s,c)+`<path d="M${f(x-20*s)} ${f(g-30*s)}h${f(40*s)}l${f(-8*s)} ${f(-7*s)}h${f(-24*s)}z" ${F(c)}/>`+R(x-10*s,g-44*s,20*s,7*s,c)+`<path d="M${f(x-16*s)} ${f(g-44*s)}h${f(32*s)}l${f(-10*s)} ${f(-8*s)}h${f(-12*s)}z" ${F(c)}/>`+R(x-3*s,g-58*s,6*s,6*s,'--fc'),
-    umeda:(x,c)=>R(x,g-72*s,10*s,72*s,c)+R(x+16*s,g-72*s,10*s,72*s,c)+R(x,g-76*s,26*s,7*s,c)+`<circle cx="${f(x+13*s)}" cy="${f(g-72.5*s)}" r="${f(2.6*s)}" style="fill:var(--bg)"/>`,
+    hill:(x,w,h,c)=>`<path d="M${f(x)} ${g}Q${f(x+w*.2)} ${f(g-h*.9*s)} ${f(x+w*.38)} ${f(g-h*.8*s)}Q${f(x+w*.55)} ${f(g-h*1.25*s)} ${f(x+w*.68)} ${f(g-h*.75*s)}Q${f(x+w*.85)} ${f(g-h*.6*s)} ${f(x+w)} ${g}Z" ${F(c)}/>`,
+    fab:(x,c)=>R(x,g-30*s,96*s,30*s,c)+[0,1,2,3].map(i=>R(x+(10+i*22)*s,g-42*s,7*s,12*s,c)).join('')+[...Array(9)].map((_,i)=>R(x+(6+i*10)*s,g-22*s,6*s,3*s,'--bg',' opacity=".6"')).join(''),
     dome:(x,c)=>R(x-36*s,g-22*s,72*s,22*s,c)+[...Array(9)].map((_,i)=>R(x-30*s+i*7.4*s,g-20*s,2*s,18*s,'--bg',' opacity=".5"')).join('')+R(x-26*s,g-28*s,52*s,6*s,c)+`<path d="M${f(x-22*s)} ${f(g-28*s)}A${f(22*s)} ${f(15*s)} 0 0 1 ${f(x+22*s)} ${f(g-28*s)}Z" ${F(c)}/>`,
     diet:(x,c)=>R(x-40*s,g-20*s,80*s,20*s,c)+R(x-11*s,g-46*s,22*s,26*s,c)+`<path d="M${f(x-11*s)} ${f(g-46*s)}L${f(x)} ${f(g-62*s)}L${f(x+11*s)} ${f(g-46*s)}Z" ${F(c)}/>`+[...Array(8)].map((_,i)=>R(x-36*s+i*9.5*s,g-17*s,2*s,15*s,'--bg',' opacity=".5"')).join(''),
     crane:(x,c,h)=>{h=h*s;let q=R(x-2*s,g-h,4*s,h,c);for(let y=g-h+6*s;y<g;y+=8*s)q+=`<path d="M${f(x-2*s)} ${f(y)}l${f(4*s)} ${f(6*s)}" style="stroke:var(--bg)" stroke-opacity=".5" stroke-width="${f(.8*s)}"/>`;
@@ -831,7 +815,7 @@ const skyband=sv=>{
     glass:(x,c,h)=>{const w=16*s;h*=s;return `<path d="M${f(x)} ${g}V${f(g-h+8*s)}L${f(x+w)} ${f(g-h)}V${g}Z" ${F(c)}/>`+R(x+w*.2,g-h+10*s,w*.12,h-12*s,'--bg',' opacity=".45"');}};
   const k=x=>FR(x),W2=W/2;
   if(set==='st'){o+=L.apt(W*.04,'--k2')+L.lotte(W*.2,'--k2')+L.nst(W*.33,'--k2')+(nar?'':L.offices(W*.4,'--k2',3))+L.offices(W*.55,'--j2',3)+L.ttower(W*.68,'--j2')+L.offices(W*.76,'--j2',2)+L.skytree(W*.9,'--j2');}
-  else if(set==='bo'){o+=L.offices(W*.01,'--k2',nar?2:4)+L.gwangan(W*(nar?.14:.16),W*.46,'--k2')+L.castle(W*.64,'--j2')+L.offices(W*.73,'--j2',2)+L.umeda(W*.86,'--j2');}
+  else if(set==='jg'){o+=L.hill(W*(nar?.3:.36),W*(nar?.44:.3),58,'--k1')+L.apt(W*.05,'--k2')+(nar?'':L.offices(W*.2,'--k2',4))+L.hanok(W*(nar?.36:.45),'--k3')+L.fab(W*(nar?.62:.7),'--k2')+(nar?'':L.crane(W*.86,'--k3',74));}
   else if(set==='build'){o+=L.crane(W*.12,'--k3',70)+L.frame(W*.18,'--k2',44,46)+L.offices(W*.3,'--k2',2)+L.frame(W*.6,'--j2',40,52)+L.crane(W*.75,'--j3',78)+L.offices(W*.86,'--j2',2);}
   else if(set==='pol'){o+=L.offices(W*.03,'--k2',2)+L.dome(W*.25,'--k2')+L.offices(W*.39,'--k2',2)+L.offices(W*.55,'--j2',2)+L.diet(W*.74,'--j2')+L.offices(W*.88,'--j2',2);}
   else if(set==='past'){o+=L.offices(W*.12,'--k1',3);for(let x=W*.02;x<W*.46;x+=40*s)o+=L.hanok(x,'--k2');o+=L.offices(W*.62,'--j1',3);for(let x=W*.53;x<W-30*s;x+=36*s)o+=L.machiya(x,'--j2');}
@@ -845,8 +829,8 @@ const drawScenes=()=>{scene(sc1,2026,()=>heroIn.offsetTop+heroIn.offsetHeight+16
 const roScene=new ResizeObserver(drawScenes);roScene.observe(sc1);roScene.observe(sc2);
 
 // 정책 노선도 연표
-const EV={KR:[[1989.3,'1기 신도시'],[1997.9,'IMF 외환위기'],[2005.6,'8·31 대책'],[2008.4,'부산 북항 재개발'],[2018.9,'3기 신도시'],[2021.15,'가덕도 특별법'],[2025.49,'6·27 대출규제'],[2025.79,'10·15 대책'],[2026.42,'지방선거'],[2026.9,'금리 3.25%']],
-JP:[[1985.7,'플라자 합의'],[1990.2,'총량규제'],[1991.5,'버블 붕괴'],[2002.3,'도시재생특별법'],[2013.3,'아베노믹스'],[2016.1,'마이너스 금리'],[2024.2,'마이너스 해제'],[2024.68,'그랑그린 개업'],[2025.28,'오사카 엑스포'],[2026.7,'금리 1.25%']]};
+const EV={KR:[[1989.3,'1기 신도시'],[1997.9,'IMF 외환위기'],[2005.6,'8·31 대책'],[2018.9,'3기 신도시'],[2025.49,'6·27 대출규제'],[2025.79,'10·15 대책'],[2026.5,'전남광주 통합'],[2026.9,'금리 3.25%']],
+JP:[[1985.7,'플라자 합의'],[1990.2,'총량규제'],[1991.5,'버블 붕괴'],[2002.3,'도시재생특별법'],[2013.3,'아베노믹스'],[2016.1,'마이너스 금리'],[2024.2,'마이너스 해제'],[2026.7,'금리 1.25%']]};
 const T0=1985,T1=2030,NOW=2026.94,BRK=2024;
 const f=t=>t<=BRK?(t-T0)/(BRK-T0)*0.5:0.5+(t-BRK)/(T1-BRK)*0.5;
 const TICKS=[1985,1990,1995,2000,2005,2010,2015,2020,2024,2026,2028,2030];
@@ -894,25 +878,27 @@ const renderBills=()=>{const q=qIn.value.trim().toLowerCase();
 <td data-l="법안·조치"><div class="bill-t">${esc(b.title)}${n?CHG('bills'):''}</div><div class="small">${esc(b.summary)}</div></td>
 <td data-l="진행 단계">${track(stg(b.stage),c)}<div class="stage">${esc(STAGES[stg(b.stage)])}</div></td>
 <td data-l="시장 영향">${esc(b.impact)}</td>
-<td data-l="최종 확인"><span style="white-space:nowrap">${esc(b.updated)}</span>${u?`<br><a href="${esc(u)}">출처</a>`:''}</td></tr>`}).join(''):`<tr><td colspan="5" class="small">조건에 맞는 항목이 없습니다. 검색어를 지우거나 '전체'를 눌러 보세요.</td></tr>`;};
+<td data-l="최종 확인"><span style="white-space:nowrap">${esc(b.updated)}</span>${u?`<br><a href="${esc(u)}">출처</a>`:''}</td></tr>`}).join(''):`<tr><td colspan="5" class="small">조건에 맞는 항목이 없습니다. 검색어를 지우거나 '전체'를 눌러 보세요.</td></tr>`;renderJg();};
+const renderJg=()=>{const el=document.getElementById('jgbills'),rows=bills.filter(b=>b.scope==='전남광주').sort((a,b)=>String(b.updated).localeCompare(String(a.updated)));
+  el.innerHTML=rows.length?rows.map(b=>{const u=safeUrl(b.source),n=!!(b.logged&&CUR&&CUR.updated&&String(b.logged)===String(CUR.updated.bills));return `<li${n?' class="is-new"':''}><b>${esc(b.title)}</b>${n?CHG('bills'):''}<div class="prog-s">${track(stg(b.stage),'KR')}<span class="stage">${esc(STAGES[stg(b.stage)])}</span></div><div class="small">${esc(b.summary)}</div><div class="small">확인 ${esc(b.updated)}${u?` · <a href="${esc(u)}">출처</a>`:''}</div></li>`;}).join(''):'<li class="small">등록된 항목이 없습니다.</li>';};
 sf.querySelectorAll('[data-f]').forEach(b=>b.addEventListener('click',()=>{filt=b.dataset.f;sf.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderBills();}));
 qIn.addEventListener('input',renderBills);renderBills();
 
 // 연구 질문
-const PRE=['부산이 오사카처럼 반등하려면 어떤 조건이 필요한가요?','서울의 토지거래허가와 도쿄의 전매 제한 요청, 어느 쪽이 효과적일까요?','우메키타와 부산 북항 재개발을 비교해 주세요.','서울 집값이 1990년 도쿄처럼 급락할 가능성은?'];
+const PRE=['전남광주 반도체 산단이 주택시장을 바꾸려면 어떤 절차가 남았나요?','서울의 토지거래허가와 도쿄의 전매 제한 요청, 어느 쪽이 효과적일까요?','전남광주 토지거래허가구역 해제는 어떤 영향을 줄까요?','서울 집값이 1990년 도쿄처럼 급락할 가능성은?'];
 const ta=document.getElementById('qa');
 document.getElementById('presets').innerHTML=PRE.map((p,i)=>`<button class="chip" data-p="${i}">${esc(p)}</button>`).join('');
 document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{ta.value=PRE[+b.dataset.p];ta.focus();}));
 const ans=document.getElementById('ans'),astat=document.getElementById('astat'),go=document.getElementById('go'),stopB=document.getElementById('stop');
 let ctrl=null,sampleFn=null,sampleTried=false;
 const getSample=async()=>{if(sampleTried)return sampleFn;sampleTried=true;try{sampleFn=window.claude&&window.claude.use?await window.claude.use('sample'):null;}catch(e){sampleFn=null;}return sampleFn;};
-const context=()=>JSON.stringify({기준일:'2026-12-11',범위:'도시·건축·부동산 정책과 시장만',도시:CITY,국가변수:FACTORS,법안:bills.map(b=>({국가:b.country,범위:b.scope,제목:b.title,요약:b.summary,단계:STAGES[stg(b.stage)],영향:b.impact})),정치:WHO.map(w=>[w[1],w[2],w[3],w[4]]),과거:[PAST,PAST2],예측:FC,일정:CAL});
+const context=()=>JSON.stringify({기준일:'2026-12-11',범위:'도시·건축·부동산 정책과 시장만',도시:CITY,국가변수:FACTORS,법안:bills.map(b=>({국가:b.country,범위:b.scope,제목:b.title,요약:b.summary,단계:STAGES[stg(b.stage)],영향:b.impact})),정치:WHO.map(w=>[w[1],w[2],w[3],w[4]]),과거:PAST,예측:FC,일정:CAL});
 go.addEventListener('click',async()=>{
   const q=ta.value.trim();if(!q){astat.textContent='질문을 입력해 주세요.';return;}
   const sm=await getSample();
   if(!sm){astat.textContent='이 화면에서는 Claude 분석 기능을 쓸 수 없습니다. claude.ai에서 로그인한 상태로 열어 주세요.';return;}
   if(ctrl)ctrl.abort();ctrl=new AbortController();go.disabled=true;stopB.hidden=false;ans.textContent='분석 중...';astat.textContent='';
-  const prompt=`당신은 서울·도쿄, 부산·오사카를 비교하는 도시정책 연구원입니다. 도시·건축·부동산 정책과 시장만 다루고 다른 분야 정책은 다루지 마세요. 아래 JSON 자료만 근거로 한국어로 답하고, 자료에 없는 내용은 추측이라고 밝히세요. 투자 조언은 하지 마세요. 마크다운 기호 없이 짧은 문단과 '- ' 목록으로 400~700자 안팎으로 답하세요.\n\n자료:\n${context()}\n\n질문: ${q}`;
+  const prompt=`당신은 서울과 도쿄를 비교하고 전남광주통합특별시의 정책 진행을 따라가는 도시정책 연구원입니다. 도시·건축·부동산 정책과 시장만 다루고 다른 분야 정책은 다루지 마세요. 아래 JSON 자료만 근거로 한국어로 답하고, 자료에 없는 내용은 추측이라고 밝히세요. 투자 조언은 하지 마세요. 마크다운 기호 없이 짧은 문단과 '- ' 목록으로 400~700자 안팎으로 답하세요.\n\n자료:\n${context()}\n\n질문: ${q}`;
   try{const r=await sm(prompt,{signal:ctrl.signal,modelTier:'default',onText:({text})=>{ans.textContent=text;}});ans.textContent=r.text;astat.textContent=r.truncated?'답변이 길어 일부가 잘렸습니다.':'이 페이지 자료 기준 분석입니다.';}
   catch(e){if(e&&e.code==='not_granted')astat.textContent='Claude 분석 사용이 허용되지 않았습니다.';else if(e&&e.code==='rate_limited')astat.textContent='요청이 많습니다. 잠시 뒤 다시 시도해 주세요.';else if(ctrl.signal.aborted)astat.textContent='중지했습니다.';else astat.textContent='분석 중 문제가 생겼습니다. 다시 시도해 주세요.';if(e&&e.text)ans.textContent=e.text;}
   finally{go.disabled=false;stopB.hidden=true;}});
@@ -933,6 +919,10 @@ const setBriefs=arr=>{if(!arr.length)return;const cur=bsel.disabled?0:(+bsel.val
   const i=Math.min(cur,briefs.length-1);bsel.value=String(i);showBrief(i);};
 const setBills=arr=>{if(!arr.length)return;bills=arr;renderBills();const latest=bills.map(b=>String(b.updated||'')).sort().pop();st.textContent=`연구 데이터와 연결됨. 항목 ${bills.length}건, 가장 최근 확인 ${latest}.`;};
 const setStatus=d=>{if(d&&d.asof)document.getElementById('asof').textContent=`기준일 ${d.asof}. ${d.note||''}`;};
+const setWeekly=w=>{const cities=AR(w&&w.cities).filter(c=>c&&AR(c.sites).length);if(!cities.length)return;
+  document.getElementById('wksum').textContent=String(w.summary||'');
+  document.getElementById('wkcols').innerHTML=cities.map(c=>`<article class="board" style="--c:var(--kr)"><div class="bbody"><h4>${esc(c.city)} · ${esc(c.label)}</h4>${AR(c.sites).map(s=>{const u=safeUrl(s.url);return `<div class="stat"><span>${u?`<a href="${esc(u)}">${esc(s.name)}</a>`:esc(s.name)}</span><b>${esc(s.area)}</b><small>${esc(s.place)} · 착공 ${esc(s.start)}${s.finish?` · 준공 예정 ${esc(s.finish)}`:''}</small></div>`;}).join('')}</div></article>`).join('');
+  document.getElementById('wknote').textContent=`${KD(w.asof)} 조사. ${w.note||''}`;document.getElementById('weekly').hidden=false;};
 if(!onClaude){
   // 일반 웹: Claude 분석 섹션은 쓸 수 없으므로 빼고 자료실 번호를 당김
   const ask=document.getElementById('ask');if(ask)ask.remove();document.querySelectorAll('a[href="#ask"]').forEach(a=>a.remove());
@@ -940,6 +930,7 @@ if(!onClaude){
   if(location.protocol!=='file:')(async()=>{const J=async p=>{const r=await fetch(p,{cache:'no-cache'});if(!r.ok)throw new Error(p);return r.json();};
     try{setBills((await J('data/bills.json')).filter(b=>b&&typeof b==='object'));}catch(e){}
     try{setStatus(await J('data/status.json'));}catch(e){}
+    try{setWeekly(await J('data/weekly.json'));}catch(e){}
     try{const ds=(await J('data/briefs/index.json')).map(String).filter(d=>/^\d{4}-\d\d-\d\d$/.test(d)).sort().reverse().slice(0,14);
       setBriefs((await Promise.all(ds.map(d=>J('data/briefs/'+d+'.json').catch(()=>null)))).filter(Boolean));}catch(e){}})();
 }
@@ -959,7 +950,7 @@ if(!onClaude){
  const SH={
   mapband:['<path d="M24 2C14.6 2 7 9.6 7 19c0 13 17 27 17 27s17-14 17-27C41 9.6 33.4 2 24 2z"/>',22],
   'seoul-tokyo':['<path d="M13 47V15l6-6h10l6 6v32z"/><rect x="23" y="1" width="2" height="9"/>',33],
-  'busan-osaka':['<path d="M5 9a6 6 0 0 1 6-6h26a6 6 0 0 1 6 6v28c-4 0-6 3-9.5 3S28 37 24 37s-6 3-9.5 3S9 37 5 37z"/>',25],
+  'jeonnam-gwangju':['<path d="M5 9a6 6 0 0 1 6-6h26a6 6 0 0 1 6 6v28c-4 0-6 3-9.5 3S28 37 24 37s-6 3-9.5 3S9 37 5 37z"/>',25],
   brief:['<path d="M9 5h30a5 5 0 0 1 5 5v22a5 5 0 0 1-5 5H23l-10 9v-9H9a5 5 0 0 1-5-5V10a5 5 0 0 1 5-5z"/>',26],
   bills:['<path d="M11 2h19l11 11v31a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><path d="M30 2v11h11" fill="#fff" opacity=".55"/>',34],
   factors:[gear()+'<circle cx="24" cy="24" r="12.5" fill="#fff" opacity=".35"/>',29],

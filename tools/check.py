@@ -5,6 +5,7 @@
   headline이 "[뒤늦게 확인] "으로 시작하지 않는 항목
 - 미래 예측의 도시별 확률 합이 100인지
 - content.json updated, bills.json logged 날짜 형식
+- 브리핑 pair와 법안 scope가 지금 다루는 범위(서울·도쿄, 전남광주, 국가)인지
 - 자료실 목록과 파일이 서로 맞는지, 7일 지난 보관본이 남아 있지 않은지
 문제가 있으면 목록을 출력하고 종료 코드 1로 끝납니다.
 """
@@ -16,6 +17,8 @@ import sys
 
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 LATE = "[뒤늦게 확인] "
+PAIRS = {"서울·도쿄", "전남광주", "국가"}
+SCOPES = {"서울", "도쿄", "전남광주", "국가"}
 problems = []
 
 
@@ -38,6 +41,8 @@ if not problems:
         cutoff = (dt.date.fromisoformat(d) - dt.timedelta(days=1)).isoformat()
         for kind in ("realestate", "politics", "policy"):
             for item in brief.get(kind, []):
+                if item.get("pair") not in PAIRS:
+                    problems.append(f"briefs/{d}.json {kind}: 범위 밖 pair ({item.get('pair')})")
                 date = str(item.get("date", ""))
                 head = str(item.get("headline", ""))
                 if DATE.match(date) and date < cutoff and not head.startswith(LATE):
@@ -56,6 +61,8 @@ if not problems:
         if not DATE.match(str(value)):
             problems.append(f"content.json updated.{key}: 날짜 형식이 아님 ({value})")
     for bill in load("data/bills.json"):
+        if bill.get("scope") not in SCOPES:
+            problems.append(f"bills.json {bill.get('id')}: 범위 밖 scope ({bill.get('scope')})")
         if "logged" in bill and not DATE.match(str(bill["logged"])):
             problems.append(f"bills.json {bill.get('id')}: logged 형식이 아님 ({bill['logged']})")
 
