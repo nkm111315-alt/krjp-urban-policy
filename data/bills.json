@@ -76,12 +76,12 @@
     "country": "KR",
     "scope": "국가",
     "title": "도시 및 주거환경정비법 개정안",
-    "summary": "재건축·재개발 절차 단축과 공공 지원 확대. 2026년 2월 국토위를 통과했지만 본회의는 아직입니다. 민주당이 12/22·29 본회의를 추진하고, 국민의힘은 12/21 의총에서 22일 본회의 필리버스터 방침을 정했습니다(범위는 22일 원내대표 결정). 22일은 일몰법안 중심이라 주택공급 3법은 29일로 밀릴 수 있고, 민간 용적률은 민주당 1.2배·국민의힘 1.3배로 이견이 남아 처리는 불확실합니다.",
+    "summary": "재건축·재개발 절차 단축과 공공 지원 확대. 2026년 2월 국토위를 통과하고 법사위도 마쳤지만 본회의에 상정되지 못했습니다. 12/27 보도로는 일몰법 8건과 별개이고 12/29 본회의 안건에도 오르지 않았으며, 민간 용적률은 민주당 1.2배·국민의힘 1.3배로 이견이 남아 연내 처리가 어렵습니다.",
     "stage": 2,
     "impact": "중장기 공급 확대, 단기 효과는 제한적",
-    "updated": "2026-12-21",
-    "source": "https://www.fnnews.com/news/202612211855021497",
-    "logged": "2026-12-22"
+    "updated": "2026-12-27",
+    "source": "https://www.fnnews.com/news/202612271228007683",
+    "logged": "2026-12-28"
   },
   {
     "id": "kr-jaejeongbi",
@@ -310,5 +310,41 @@
     "updated": "2026-12-09",
     "source": "https://assem.jeonnam-gwangju.go.kr/bills/viewer.do?searchBillId=1124",
     "logged": "2026-12-27"
+  },
+  {
+    "id": "kr-jngj-dev-ords",
+    "country": "KR",
+    "scope": "전남광주",
+    "title": "도시개발·도시재생·택지개발·하남3지구 조례안 묶음",
+    "summary": "통합도시교통위원회 11/20 의결 뒤 12/9 본회의를 통과했습니다(도시개발 1239, 택지개발사업 특별회계 1238, 하남3지구 1241, 도시재생 사후관리 1237). 12/27 의안 목록에는 공포일이 없습니다.",
+    "stage": 3,
+    "impact": "통합 후 도시개발 사업의 근거 정비",
+    "updated": "2026-12-09",
+    "source": "https://assem.jeonnam-gwangju.go.kr/bills/viewer.do?searchBillId=1239",
+    "logged": "2026-12-28"
+  },
+  {
+    "id": "kr-jngj-jeonse-ord",
+    "country": "KR",
+    "scope": "전남광주",
+    "title": "전세사기피해 예방 및 임차인 보호·지원 조례",
+    "summary": "안전건설위원회 12/8, 본회의 12/16에 통과했고 12/27 의안 목록에 공포일이 없습니다.",
+    "stage": 3,
+    "impact": "임대차 시장 안전망, 영향은 제한적",
+    "updated": "2026-12-16",
+    "source": "https://assem.jeonnam-gwangju.go.kr/bills/viewer.do?searchBillId=1363",
+    "logged": "2026-12-28"
+  },
+  {
+    "id": "kr-public-inst-2nd",
+    "country": "KR",
+    "scope": "전남광주",
+    "title": "제2차 공공기관 지방이전 계획(전남광주 16곳)",
+    "summary": "정부가 12/23 계획을 발표해 전남광주에 전력산업 5곳, 문화예술·한국학 10곳, 수산 1곳을 배정했습니다. 이전은 2027년 하반기부터이고 기관별 계획은 내년 상반기에 세웁니다. 반도체·AI 기관은 빠졌습니다.",
+    "stage": 3,
+    "impact": "혁신도시 인구와 부동산 수요",
+    "updated": "2026-12-23",
+    "source": "https://www.news1.kr/local/gwangju-jeonnam/6396553",
+    "logged": "2026-12-28"
   }
 ]
