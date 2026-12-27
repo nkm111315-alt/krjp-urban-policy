@@ -12,6 +12,16 @@ model: sonnet
 - **전남광주통합특별시** (비교 도시 없음)
 둘을 항상 모두 다룹니다. 국가 단위 정보(금리, 전국 대출 규제)는 세 도시 시장에 직접 영향을 줄 때만 넣고 pair를 "국가"로 표시합니다.
 
+## 전남광주 공식 조사 기관
+시청 보도자료에서 주택·미분양·정비사업·산단 소식을 봅니다. 뉴스에 안 나오는 조례가 많으므로 언론보다 아래 원문을 먼저 봅니다. 모두 WebFetch로 열립니다. 접속이 끊기면 두 번까지 다시 시도하고, 그래도 안 되면 보고에 "접속 실패"라고 적습니다.
+- **전남광주통합특별시청** 보도자료: https://www.jeonnam-gwangju.go.kr/boardList.do?boardId=JG_0000000003&pageId=jngj22 (첫 쪽 10건만 보이므로 매일 확인)
+- **전남광주통합특별시의회**
+  - 최근 의안: https://assem.jeonnam-gwangju.go.kr/bills/search/LoadingList.json?searchLsnNo=1&searchCltype=all&searchBillLclss2=R&pageIndex=1&recordCountPerPage=30
+  - 도시계획·정비사업·주택 담당 위원회: 위 주소 끝에 `&searchCmtId=28`(통합도시교통위원회), `&searchCmtId=9`(안전건설위원회)를 붙임
+  - 의안 상세(출처 링크로 사용): https://assem.jeonnam-gwangju.go.kr/bills/viewer.do?searchBillId=<목록의 billId>
+  - 목록 읽는 법: cmtVoteDate 위원회 의결, psVoteDate 본회의 의결, promDate 공포일
+  - 보도자료: https://council.jeonnam-gwangju.go.kr/jngjassem/board/7 · 조례안 예고: https://council.jeonnam-gwangju.go.kr/jngjassem/board/43
+
 ## 범위 규칙 (반드시 지킴)
 **부산과 오사카는 조사하지 않습니다.** "광주"는 전남광주통합특별시만 뜻하며 경기도 광주시 소식은 넣지 않습니다.
 

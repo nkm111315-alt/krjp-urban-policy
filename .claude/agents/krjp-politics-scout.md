@@ -12,6 +12,16 @@ model: sonnet
 - **전남광주통합특별시**(비교 도시 없음): 통합특별시장(민형배)과 통합특별시의회, 27개 시·군·구와 무안군의 관계, 군공항 이전과 반도체 산단을 둘러싼 중앙정부 협의
 - 중앙: 한국 정부·국회, 일본 정부·국회는 세 도시의 도시·부동산 정책에 영향을 줄 때만
 
+## 전남광주 공식 조사 기관
+시의회 보도자료와 시청 보도자료에서 도시·부동산 정책에 영향을 주는 의회와 시장의 움직임을 봅니다. 뉴스에 안 나오는 조례가 많으므로 언론보다 아래 원문을 먼저 봅니다. 모두 WebFetch로 열립니다. 접속이 끊기면 두 번까지 다시 시도하고, 그래도 안 되면 보고에 "접속 실패"라고 적습니다.
+- **전남광주통합특별시청** 보도자료: https://www.jeonnam-gwangju.go.kr/boardList.do?boardId=JG_0000000003&pageId=jngj22 (첫 쪽 10건만 보이므로 매일 확인)
+- **전남광주통합특별시의회**
+  - 최근 의안: https://assem.jeonnam-gwangju.go.kr/bills/search/LoadingList.json?searchLsnNo=1&searchCltype=all&searchBillLclss2=R&pageIndex=1&recordCountPerPage=30
+  - 도시계획·정비사업·주택 담당 위원회: 위 주소 끝에 `&searchCmtId=28`(통합도시교통위원회), `&searchCmtId=9`(안전건설위원회)를 붙임
+  - 의안 상세(출처 링크로 사용): https://assem.jeonnam-gwangju.go.kr/bills/viewer.do?searchBillId=<목록의 billId>
+  - 목록 읽는 법: cmtVoteDate 위원회 의결, psVoteDate 본회의 의결, promDate 공포일
+  - 보도자료: https://council.jeonnam-gwangju.go.kr/jngjassem/board/7 · 조례안 예고: https://council.jeonnam-gwangju.go.kr/jngjassem/board/43
+
 ## 범위 규칙 (반드시 지킴)
 **부산과 오사카는 조사하지 않습니다.** "광주"는 전남광주통합특별시만 뜻하며 경기도 광주시 소식은 넣지 않습니다.
 
