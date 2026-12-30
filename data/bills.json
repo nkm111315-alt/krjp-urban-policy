@@ -160,12 +160,12 @@
     "country": "KR",
     "scope": "전남광주",
     "title": "광주 군공항 이전 특별법 개정안",
-    "summary": "국방위·법사위를 통과했지만 12/29 본회의 안건에 들지 못했습니다. 1/8까지의 임시국회 처리를 노리며 무안 주민투표는 2~3월 전망입니다.",
+    "summary": "12/7 국방위와 12/8 법사위를 통과했지만 12/29 본회의에 오르지 못했고, 민주당은 1/8 임시국회 처리를 목표로 합니다. 필리버스터와 여야 대치로 통과 시점은 불투명하며 무안 주민투표는 2~3월 전망입니다.",
     "stage": 2,
     "impact": "반도체 산단 부지 확보 시점을 좌우",
-    "updated": "2026-12-29",
-    "source": "https://www.namdonews.com/news/articleView.html?idxno=933434",
-    "logged": "2026-12-30"
+    "updated": "2026-12-30",
+    "source": "https://www.gjdaily.net/news/articleView.html?idxno=102910",
+    "logged": "2026-12-31"
   },
   {
     "id": "kr-jngj-act-sandan",
@@ -196,12 +196,12 @@
     "country": "KR",
     "scope": "전남광주",
     "title": "반도체 산단 주변 토지거래허가구역 94% 해제",
-    "summary": "허가구역이 364.19㎢에서 20.64㎢로 줄어든 조정안이 12/29 시행됐고 남은 구역은 2028-12-28까지 유지됩니다.",
+    "summary": "허가구역이 364.19㎢에서 20.64㎢로 줄어든 조정안이 12/29 시행됐고, 광산구 6.09㎢·서구 7.87㎢·남구 6.68㎢가 2028-12-28까지 남습니다. 통합시는 과열 징후가 보이면 직접 재지정하는 방안을 검토합니다.",
     "stage": 4,
     "impact": "해제 지역 토지 거래 회복, 투기 과열 시 재지정 가능성",
     "updated": "2026-12-29",
-    "source": "https://www.news1.kr/local/gwangju-jeonnam/6397776",
-    "logged": "2026-12-30"
+    "source": "https://biz.heraldcorp.com/article/10979755",
+    "logged": "2026-12-31"
   },
   {
     "id": "kr-jngj-chip-sandan",
@@ -358,5 +358,17 @@
     "updated": "2026-12-29",
     "logged": "2026-12-30",
     "source": "https://www.ajunews.com/view/20261229153727217"
+  },
+  {
+    "id": "kr-muan-referendum",
+    "country": "KR",
+    "scope": "전남광주",
+    "title": "무안 군공항 이전 주민투표 절차(이전주변지역 고시)",
+    "summary": "국방부가 12/29 무안군 전역 451.78㎢를 이전주변지역으로 고시했습니다. 지원계획 확정, 공청회, 장관의 투표 요구가 남았고 투표는 2~3월로 전망됩니다.",
+    "stage": 1,
+    "impact": "군공항 이전과 부지 반도체 산단 일정의 선결 조건",
+    "updated": "2026-12-29",
+    "logged": "2026-12-31",
+    "source": "https://news.jkn.co.kr/post/1206178"
   }
 ]
